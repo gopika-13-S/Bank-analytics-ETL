@@ -1,0 +1,327 @@
+transaction_id,customer_id,amount,type,timestamp,merchant,status,name,email,phone,city,account_type,risk_flag
+TXN000001,CUST0082,34411.22,credit,2024-12-16 10:53:00,Gutierrez and Sons,success,Paul Molina,howardmatthew@example.net,001-907-688-3016,North Drew,current,HIGH
+TXN000002,CUST0030,41091.91,debit,2024-07-24 08:04:00,Christensen PLC,success,Denise Davenport,david46@example.com,001-399-666-3876x177,New Judithmouth,salary,HIGH
+TXN000005,CUST0069,13144.45,debit,2024-10-25 12:23:00,Church LLC,success,Michael Wilkinson,willisjonathan@example.com,001-275-244-4959,Moodymouth,savings,HIGH
+TXN000010,CUST0056,7916.31,credit,2024-05-14 16:48:00,"Keith, Nunez and Hubbard",success,Patrick Solis,ballardsharon@example.net,471-469-7234,West Jerome,salary,MEDIUM
+TXN000011,CUST0065,45632.27,debit,2024-11-23 16:38:00,Wilson Ltd,success,Adam Wyatt,grayandrew@example.com,001-519-245-2514x19742,East Janicestad,salary,HIGH
+TXN000012,CUST0020,18701.95,credit,2024-10-03 16:58:00,Johnson-Caldwell,success,Erika Cline,srobertson@example.org,+1-211-385-5624x7652,Mannstad,savings,HIGH
+TXN000014,CUST0031,2905.68,credit,2024-02-13 23:31:00,"Thompson, Grant and Rose",success,Gabriela Gonzalez,tammyandrews@example.org,658.344.0836,North Rebeccahaven,current,LOW
+TXN000018,CUST0057,44981.71,debit,2024-03-02 07:14:00,"Butler, Edwards and Ortiz",success,Jeffrey Shaffer,uwhite@example.com,613-430-2518x3672,East Donnabury,savings,HIGH
+TXN000019,CUST0044,1061.5,credit,2024-10-28 07:00:00,Crawford Group,success,Jason Hurley,gtapia@example.com,001-400-853-7015x45577,Port Kylehaven,current,LOW
+TXN000028,CUST0063,24073.11,debit,2024-01-31 05:24:00,"Huber, Zamora and Davis",success,Jack Cooley,juliebarnes@example.net,(362)667-6411,South Christina,salary,HIGH
+TXN000030,CUST0072,33096.95,debit,2024-03-20 06:18:00,Jones LLC,success,Eric Diaz,tparrish@example.net,418-728-8722x804,New Samanthaport,current,HIGH
+TXN000032,CUST0062,25147.49,credit,2024-01-30 16:05:00,Bell Inc,success,Joseph Hill,shawnanderson@example.com,450.794.6033x3141,Alexanderton,salary,HIGH
+TXN000041,CUST0014,46947.11,credit,2024-05-15 03:56:00,"Gibson, Cooper and Boyd",success,Andrew Mercado,glennadams@example.org,+1-421-881-3574x466,Larryton,savings,HIGH
+TXN000043,CUST0044,10187.83,debit,2024-09-15 15:16:00,"Clark, Gallegos and Huerta",success,Jason Hurley,gtapia@example.com,001-400-853-7015x45577,Port Kylehaven,current,HIGH
+TXN000044,CUST0012,31717.88,debit,2024-01-23 00:21:00,Daniels Inc,success,Miss Rachel Wilcox,ronaldjohnson@example.net,+1-925-926-5386,Melissaborough,salary,HIGH
+TXN000046,CUST0072,493.39,credit,2024-12-19 04:34:00,Brown-Smith,success,Eric Diaz,tparrish@example.net,418-728-8722x804,New Samanthaport,current,LOW
+TXN000048,CUST0047,44950.08,credit,2024-07-02 06:43:00,Mclaughlin-Stafford,success,Sharon Gonzalez,sheena84@example.net,(438)755-5691,North Lorraineside,current,HIGH
+TXN000049,CUST0086,5148.65,debit,2024-11-13 23:09:00,Baldwin and Sons,success,Omar Mclaughlin,brandonandersen@example.com,001-639-863-5378x440,Reedland,current,MEDIUM
+TXN000051,CUST0043,39121.5,debit,2024-12-08 23:51:00,Rodriguez Inc,success,Karen Suarez,ashleegriffin@example.com,(210)297-2821,Port Katherinemouth,savings,HIGH
+TXN000053,CUST0029,9986.65,debit,2024-06-28 09:52:00,Lewis Ltd,success,Jacqueline Shepherd,spencerclayton@example.org,726.475.3207,Lake Christianborough,salary,MEDIUM
+TXN000054,CUST0029,1192.99,credit,2024-07-23 10:17:00,West-Gregory,success,Jacqueline Shepherd,spencerclayton@example.org,726.475.3207,Lake Christianborough,salary,LOW
+TXN000055,CUST0099,13963.46,debit,2024-12-13 17:21:00,"House, Moore and Campbell",success,Peter Ellison,xwatson@example.org,751-446-8934x793,North Mackenzie,current,HIGH
+TXN000056,CUST0015,43853.15,debit,2024-04-01 18:16:00,Lee-Hall,success,Austin Sharp,william24@example.org,2994879894,Stevenstad,salary,HIGH
+TXN000064,CUST0078,32738.73,debit,2024-08-14 14:43:00,Schwartz and Sons,success,Patricia Castaneda,charles79@example.com,001-514-327-2122x9178,Garzashire,current,HIGH
+TXN000069,CUST0074,9729.82,debit,2024-09-10 12:15:00,Johnson-Compton,success,Michael Browning,jwright@example.net,895.662.4696,Reginaburgh,savings,MEDIUM
+TXN000076,CUST0031,13593.04,debit,2024-10-03 02:08:00,"Oliver, Anderson and Pace",success,Gabriela Gonzalez,tammyandrews@example.org,658.344.0836,North Rebeccahaven,current,HIGH
+TXN000079,CUST0050,45242.88,credit,2024-10-21 12:30:00,"Smith, Rivera and Collier",success,Angela Thompson,pmoore@example.com,294.437.5474x10066,Douglasview,current,HIGH
+TXN000083,CUST0093,8260.59,debit,2024-03-06 19:34:00,Sullivan and Sons,success,Jessica Perry,earlrobinson@example.net,(981)913-2705x3735,North Samantha,savings,MEDIUM
+TXN000084,CUST0051,29598.72,credit,2024-02-12 20:27:00,"Davis, Washington and Ayers",success,Logan Bowman,randolphderrick@example.com,626.602.7782x8294,East Robert,salary,HIGH
+TXN000086,CUST0042,16881.65,debit,2024-05-22 13:16:00,"Williams, Grant and Stanley",success,Joshua Carroll,jclark@example.com,556.851.1829,New Sandra,savings,HIGH
+TXN000087,CUST0061,978.97,credit,2024-06-28 07:41:00,Beltran-Allen,success,Brittney Gutierrez,richardkoch@example.org,7155345390,New Courtneyfort,current,LOW
+TXN000088,CUST0100,47864.71,credit,2024-01-16 07:12:00,Hernandez and Sons,success,Haley Wilson,peter76@example.com,+1-381-709-4197x04840,Rodgersborough,current,HIGH
+TXN000091,CUST0096,35920.68,credit,2024-06-08 03:37:00,Perry-Jones,success,Maria Brooks,michellefigueroa@example.net,001-663-737-9296x71621,Lake Christopher,savings,HIGH
+TXN000092,CUST0040,28794.08,debit,2024-07-22 22:12:00,Moyer Group,success,Caroline Anderson,kerri85@example.org,+1-974-576-4878,Crystaltown,current,HIGH
+TXN000095,CUST0055,33079.45,credit,2024-09-16 20:21:00,"Watson, Walls and Frazier",success,Patrick Hodges,kingrobin@example.com,+1-442-388-0894x154,Jeffreyport,current,HIGH
+TXN000102,CUST0090,44006.57,credit,2024-09-21 06:05:00,Weaver and Sons,success,Crystal Davis,cody89@example.com,+1-681-564-7462x765,West Dale,savings,HIGH
+TXN000109,CUST0036,36232.0,debit,2024-02-21 06:18:00,Rice PLC,success,Tiffany Hill,masseycourtney@example.net,501.451.8427x4790,Ramirezfort,savings,HIGH
+TXN000113,CUST0024,48275.23,debit,2024-09-01 03:52:00,Johnson LLC,success,Erica Rojas,thomassmith@example.net,225.673.8737x785,Veronicafurt,savings,HIGH
+TXN000117,CUST0039,43009.73,debit,2024-06-05 18:39:00,Martinez and Sons,success,Jeffrey Lucas,wesleyhill@example.net,(514)567-3719x790,Davidview,current,HIGH
+TXN000119,CUST0085,4068.56,credit,2024-03-29 17:04:00,Lozano-Ross,success,Richard Ford,quinnrodney@example.com,(383)377-5816x16051,North Annside,salary,LOW
+TXN000122,CUST0081,29493.58,credit,2024-08-05 03:34:00,"Lewis, Eaton and Smith",success,Richard Rodgers,joe81@example.net,692-771-7906,New Chad,savings,HIGH
+TXN000123,CUST0083,7457.98,debit,2024-03-13 02:03:00,Novak-Chandler,success,Alexis Moore,amanda99@example.org,464.476.1873x04695,Allenside,current,MEDIUM
+TXN000126,CUST0011,29905.85,debit,2024-06-14 19:16:00,Oconnor Group,success,Aaron Hall,timothyatkins@example.net,208-557-8886,West Joshuafurt,salary,HIGH
+TXN000127,CUST0012,11453.93,credit,2024-12-10 08:36:00,"Mcgee, Thompson and Smith",success,Miss Rachel Wilcox,ronaldjohnson@example.net,+1-925-926-5386,Melissaborough,salary,HIGH
+TXN000130,CUST0045,20423.32,debit,2024-12-09 03:54:00,"Henry, Howard and Levine",success,Eric Goodman,jennifermckenzie@example.org,7657567149,New Catherine,savings,HIGH
+TXN000138,CUST0012,11242.79,credit,2024-08-24 03:41:00,"Pittman, Alvarez and Miller",success,Miss Rachel Wilcox,ronaldjohnson@example.net,+1-925-926-5386,Melissaborough,salary,HIGH
+TXN000144,CUST0045,16628.67,debit,2024-08-21 10:55:00,"Franklin, Velazquez and Randolph",success,Eric Goodman,jennifermckenzie@example.org,7657567149,New Catherine,savings,HIGH
+TXN000153,CUST0030,37340.85,debit,2024-02-20 20:45:00,Stewart and Sons,success,Denise Davenport,david46@example.com,001-399-666-3876x177,New Judithmouth,salary,HIGH
+TXN000154,CUST0057,8326.58,debit,2024-01-15 01:20:00,Benitez-Elliott,success,Jeffrey Shaffer,uwhite@example.com,613-430-2518x3672,East Donnabury,savings,MEDIUM
+TXN000157,CUST0049,30989.32,credit,2024-09-11 18:09:00,Johnson-Walker,success,Steven Howell,stephanie43@example.net,929-247-1093x06478,Lake Davidhaven,current,HIGH
+TXN000167,CUST0017,4515.77,debit,2024-06-16 23:26:00,"Doyle, Sanchez and Miller",success,Stephen Joyce,susan62@example.net,350-297-9996,Port Erinborough,savings,LOW
+TXN000174,CUST0030,23579.13,debit,2024-11-08 07:41:00,Hill Ltd,success,Denise Davenport,david46@example.com,001-399-666-3876x177,New Judithmouth,salary,HIGH
+TXN000175,CUST0082,41194.53,debit,2024-11-28 13:07:00,"Ashley, Brooks and Everett",success,Paul Molina,howardmatthew@example.net,001-907-688-3016,North Drew,current,HIGH
+TXN000176,CUST0006,47313.61,debit,2024-09-09 03:06:00,Schneider PLC,success,Robert Nelson,hawkinsapril@example.net,415.307.6158,Palmermouth,savings,HIGH
+TXN000179,CUST0079,20411.71,debit,2024-01-17 22:23:00,Wilson PLC,success,Laura Rivera,laurieshepherd@example.net,001-991-388-5033,Saraville,salary,HIGH
+TXN000181,CUST0070,45085.79,debit,2024-02-01 12:17:00,Walker and Sons,success,Lori Knight,summersanna@example.net,2516844536,Port David,salary,HIGH
+TXN000183,CUST0082,29861.33,credit,2024-01-26 10:15:00,"Brooks, Yoder and Coleman",success,Paul Molina,howardmatthew@example.net,001-907-688-3016,North Drew,current,HIGH
+TXN000184,CUST0073,10268.23,credit,2024-10-27 06:52:00,"Roberts, Lee and Baker",success,Amy Logan,morgancarroll@example.net,(393)700-7945,New Nicholaston,savings,HIGH
+TXN000186,CUST0033,39927.71,credit,2024-12-04 00:08:00,Vazquez-Stevens,success,Joseph Cook,jessicamelton@example.net,3248301314,Whitechester,current,HIGH
+TXN000187,CUST0046,39501.33,credit,2024-10-28 10:01:00,Jones and Sons,success,Roy Harris,dawn38@example.net,(712)859-8970x12993,Mariafurt,savings,HIGH
+TXN000188,CUST0034,2629.43,debit,2024-09-26 03:47:00,"Brown, Sanchez and Miller",success,Scott Brown,caitlinhall@example.org,(827)482-2043x2121,Nelsonfurt,salary,LOW
+TXN000198,CUST0033,18721.31,credit,2024-12-17 15:04:00,"Donaldson, Harris and Bailey",success,Joseph Cook,jessicamelton@example.net,3248301314,Whitechester,current,HIGH
+TXN000199,CUST0011,4670.57,credit,2024-07-09 04:35:00,"Mitchell, Brown and Rose",success,Aaron Hall,timothyatkins@example.net,208-557-8886,West Joshuafurt,salary,LOW
+TXN000202,CUST0046,5188.99,credit,2024-03-20 21:30:00,David and Sons,success,Roy Harris,dawn38@example.net,(712)859-8970x12993,Mariafurt,savings,MEDIUM
+TXN000203,CUST0014,17512.2,debit,2024-02-28 08:36:00,Lopez-Porter,success,Andrew Mercado,glennadams@example.org,+1-421-881-3574x466,Larryton,savings,HIGH
+TXN000206,CUST0045,315.23,credit,2024-10-16 21:25:00,Cunningham-Davis,success,Eric Goodman,jennifermckenzie@example.org,7657567149,New Catherine,savings,LOW
+TXN000207,CUST0019,37051.04,credit,2024-02-16 23:33:00,"Garcia, Boyd and Garcia",success,Patrick Adkins,luke61@example.com,5964609079,East Terribury,savings,HIGH
+TXN000212,CUST0056,5553.38,debit,2024-09-26 21:19:00,Garcia-Smith,success,Patrick Solis,ballardsharon@example.net,471-469-7234,West Jerome,salary,MEDIUM
+TXN000213,CUST0029,19769.22,credit,2024-01-04 06:19:00,Shelton Ltd,success,Jacqueline Shepherd,spencerclayton@example.org,726.475.3207,Lake Christianborough,salary,HIGH
+TXN000214,CUST0099,6870.37,debit,2024-05-28 10:07:00,"Edwards, Allison and Bowen",success,Peter Ellison,xwatson@example.org,751-446-8934x793,North Mackenzie,current,MEDIUM
+TXN000218,CUST0074,20227.1,debit,2024-05-28 03:25:00,Vazquez Inc,success,Michael Browning,jwright@example.net,895.662.4696,Reginaburgh,savings,HIGH
+TXN000230,CUST0060,29020.67,credit,2024-08-18 18:41:00,Solis-Haney,success,Jennifer Dorsey,jenningsmichelle@example.net,001-840-680-1544x06219,Hughesmouth,salary,HIGH
+TXN000241,CUST0025,11334.89,credit,2024-03-20 02:18:00,"Rush, Haynes and Morgan",success,Sharon Wilson,ugross@example.org,317-883-8709x47464,New Anthonyborough,salary,HIGH
+TXN000246,CUST0058,11707.81,credit,2024-06-07 15:57:00,Gamble and Sons,success,Philip Reynolds,lauren23@example.net,410-238-7914x100,South Kevinfort,current,HIGH
+TXN000255,CUST0090,41557.21,debit,2024-08-17 19:00:00,Anderson-Mueller,success,Crystal Davis,cody89@example.com,+1-681-564-7462x765,West Dale,savings,HIGH
+TXN000257,CUST0055,5568.23,debit,2024-05-01 09:07:00,Giles-Moody,success,Patrick Hodges,kingrobin@example.com,+1-442-388-0894x154,Jeffreyport,current,MEDIUM
+TXN000259,CUST0077,26807.33,credit,2024-03-14 09:27:00,Mcdonald and Sons,success,Eric Haas,tylerward@example.com,001-298-544-5290,East Kara,current,HIGH
+TXN000260,CUST0079,17647.27,debit,2024-04-05 21:42:00,"Martin, Griffin and Mullins",success,Laura Rivera,laurieshepherd@example.net,001-991-388-5033,Saraville,salary,HIGH
+TXN000269,CUST0025,14312.68,credit,2024-12-01 10:17:00,Kim LLC,success,Sharon Wilson,ugross@example.org,317-883-8709x47464,New Anthonyborough,salary,HIGH
+TXN000270,CUST0048,21853.2,debit,2024-08-13 12:21:00,Morgan Ltd,success,Gina Drake,shanerodgers@example.org,827.304.8925x61121,South Kimberlymouth,savings,HIGH
+TXN000271,CUST0064,34606.5,debit,2024-09-22 08:51:00,"Brown, Mason and Jordan",success,Christina Watkins,praymond@example.com,(759)891-7639x03230,South Christineland,current,HIGH
+TXN000283,CUST0028,49818.29,debit,2024-12-21 15:12:00,"Patrick, Nunez and Schmidt",success,Kevin Wolf,rknox@example.org,2052994178,East Thomaschester,salary,HIGH
+TXN000284,CUST0018,42642.79,debit,2024-03-29 22:28:00,Arias-Vasquez,success,Roger Huff,pwashington@example.org,690-693-5886x10124,Knoxborough,savings,HIGH
+TXN000285,CUST0088,48378.39,debit,2024-12-07 11:45:00,"Wilson, Williams and Valentine",success,Katherine Johnson,ojimenez@example.com,834-504-6430x578,Lyonsside,salary,HIGH
+TXN000287,CUST0082,8712.81,debit,2024-09-17 07:07:00,Kemp Group,success,Paul Molina,howardmatthew@example.net,001-907-688-3016,North Drew,current,MEDIUM
+TXN000292,CUST0088,25872.83,credit,2024-10-09 20:37:00,Rios-Wilkins,success,Katherine Johnson,ojimenez@example.com,834-504-6430x578,Lyonsside,salary,HIGH
+TXN000293,CUST0099,48313.57,debit,2024-09-14 01:53:00,Long Inc,success,Peter Ellison,xwatson@example.org,751-446-8934x793,North Mackenzie,current,HIGH
+TXN000300,CUST0004,24906.92,debit,2024-11-24 09:30:00,"Baldwin, Johnson and Freeman",success,Alexandra Freeman,johnvalencia@example.net,519-240-0260,West Sharon,salary,HIGH
+TXN000301,CUST0088,20310.57,debit,2024-02-07 22:03:00,"Bell, Hernandez and Rojas",success,Katherine Johnson,ojimenez@example.com,834-504-6430x578,Lyonsside,salary,HIGH
+TXN000302,CUST0057,20786.93,debit,2024-04-14 10:38:00,"Turner, Murphy and Anderson",success,Jeffrey Shaffer,uwhite@example.com,613-430-2518x3672,East Donnabury,savings,HIGH
+TXN000308,CUST0064,1168.58,debit,2024-09-15 14:15:00,Fuller-Jackson,success,Christina Watkins,praymond@example.com,(759)891-7639x03230,South Christineland,current,LOW
+TXN000311,CUST0094,18295.22,debit,2024-07-06 01:25:00,"Gonzalez, Castro and Cardenas",success,Sheryl Fritz,scannon@example.com,546-220-4010x2769,New Andrewberg,salary,HIGH
+TXN000313,CUST0065,22523.22,debit,2024-11-15 21:39:00,Diaz-Zuniga,success,Adam Wyatt,grayandrew@example.com,001-519-245-2514x19742,East Janicestad,salary,HIGH
+TXN000315,CUST0097,7221.93,debit,2024-09-13 01:02:00,Cline-Love,success,Jeffrey Smith MD,ddonaldson@example.org,(816)564-2262,Schneiderfurt,savings,MEDIUM
+TXN000322,CUST0081,36061.93,debit,2024-03-16 21:15:00,Houston-Wade,success,Richard Rodgers,joe81@example.net,692-771-7906,New Chad,savings,HIGH
+TXN000325,CUST0061,43642.16,credit,2024-12-27 04:33:00,Wallace LLC,success,Brittney Gutierrez,richardkoch@example.org,7155345390,New Courtneyfort,current,HIGH
+TXN000326,CUST0072,16259.23,debit,2024-09-26 12:20:00,Martin-Taylor,success,Eric Diaz,tparrish@example.net,418-728-8722x804,New Samanthaport,current,HIGH
+TXN000328,CUST0088,32169.02,debit,2024-11-08 15:12:00,Johnson Inc,success,Katherine Johnson,ojimenez@example.com,834-504-6430x578,Lyonsside,salary,HIGH
+TXN000329,CUST0036,27908.75,credit,2024-06-01 09:45:00,Griffin-Adams,success,Tiffany Hill,masseycourtney@example.net,501.451.8427x4790,Ramirezfort,savings,HIGH
+TXN000331,CUST0036,14396.59,debit,2024-07-21 11:49:00,Dougherty and Sons,success,Tiffany Hill,masseycourtney@example.net,501.451.8427x4790,Ramirezfort,savings,HIGH
+TXN000334,CUST0090,13588.36,credit,2024-11-11 23:37:00,Miller-Hinton,success,Crystal Davis,cody89@example.com,+1-681-564-7462x765,West Dale,savings,HIGH
+TXN000335,CUST0032,2547.76,credit,2024-11-22 07:03:00,Logan-Duffy,success,Teresa Cooper,jennifer31@example.net,(651)808-1284x30751,West Billyland,savings,LOW
+TXN000336,CUST0053,16521.38,debit,2024-02-21 21:49:00,"Guerrero, Levy and Campbell",success,Morgan Hunter,ewebb@example.net,+1-679-851-3540x18611,Bradleyberg,savings,HIGH
+TXN000338,CUST0062,32530.43,debit,2024-06-13 09:41:00,Perez Inc,success,Joseph Hill,shawnanderson@example.com,450.794.6033x3141,Alexanderton,salary,HIGH
+TXN000339,CUST0099,4482.14,credit,2024-09-30 23:46:00,Baxter-Salas,success,Peter Ellison,xwatson@example.org,751-446-8934x793,North Mackenzie,current,LOW
+TXN000343,CUST0068,24700.68,credit,2024-09-15 14:17:00,"Wong, Pope and Armstrong",success,Christopher Roberts,connie21@example.org,495-397-9337,Lake Davidburgh,savings,HIGH
+TXN000344,CUST0015,16540.9,debit,2024-11-27 08:45:00,Gonzalez PLC,success,Austin Sharp,william24@example.org,2994879894,Stevenstad,salary,HIGH
+TXN000345,CUST0002,36833.53,debit,2024-10-17 21:48:00,Dennis Inc,success,Melissa Sanchez,hsalas@example.net,356.664.4165,East Travisville,savings,HIGH
+TXN000346,CUST0023,30551.62,debit,2024-08-06 16:20:00,Wu-Jones,success,Julie Mckenzie,davidbullock@example.net,6515973024,East Jimmymouth,salary,HIGH
+TXN000347,CUST0052,33466.1,credit,2024-03-12 15:20:00,"Sweeney, Barnett and Smith",success,Tara Davis,davidjohnson@example.org,(656)838-4148x58367,Suttonland,current,HIGH
+TXN000355,CUST0011,26280.08,debit,2024-02-09 18:07:00,"Taylor, Carter and Ballard",success,Aaron Hall,timothyatkins@example.net,208-557-8886,West Joshuafurt,salary,HIGH
+TXN000356,CUST0071,45145.38,credit,2024-10-20 17:09:00,Cole LLC,success,Michael Jones,monicalamb@example.org,810.792.7194x213,Lake Sandraburgh,savings,HIGH
+TXN000361,CUST0010,2274.04,debit,2024-12-24 02:34:00,Humphrey-Nelson,success,Hannah Watkins,dakotahays@example.com,001-455-951-3059x47970,South Catherineland,savings,LOW
+TXN000362,CUST0009,49307.0,debit,2024-01-17 09:26:00,Ortiz-Lee,success,Melissa Serrano,merrittjoshua@example.com,751-832-7610x1026,Lake Gary,salary,HIGH
+TXN000364,CUST0049,4021.7,credit,2024-11-30 11:07:00,"Myers, Crane and Moore",success,Steven Howell,stephanie43@example.net,929-247-1093x06478,Lake Davidhaven,current,LOW
+TXN000365,CUST0069,19659.0,credit,2024-04-24 00:48:00,"Smith, Alvarado and Harrison",success,Michael Wilkinson,willisjonathan@example.com,001-275-244-4959,Moodymouth,savings,HIGH
+TXN000366,CUST0039,23155.57,debit,2024-09-29 12:52:00,"Scott, Fowler and Greene",success,Jeffrey Lucas,wesleyhill@example.net,(514)567-3719x790,Davidview,current,HIGH
+TXN000368,CUST0098,5651.1,debit,2024-11-10 00:15:00,Jimenez LLC,success,Drew Brown,michael59@example.org,508.568.3716,Glennville,current,MEDIUM
+TXN000371,CUST0028,37721.74,credit,2024-03-12 16:18:00,Lamb Ltd,success,Kevin Wolf,rknox@example.org,2052994178,East Thomaschester,salary,HIGH
+TXN000372,CUST0094,28809.76,debit,2024-05-01 09:56:00,Chen Group,success,Sheryl Fritz,scannon@example.com,546-220-4010x2769,New Andrewberg,salary,HIGH
+TXN000376,CUST0041,34818.46,debit,2024-03-17 09:24:00,Evans PLC,success,Anthony Watson,butlergloria@example.net,846.618.3114x505,South Meagan,current,HIGH
+TXN000380,CUST0011,46112.08,debit,2024-02-17 17:46:00,Walsh-Ibarra,success,Aaron Hall,timothyatkins@example.net,208-557-8886,West Joshuafurt,salary,HIGH
+TXN000383,CUST0039,47851.42,credit,2024-04-18 06:47:00,Freeman-Roman,success,Jeffrey Lucas,wesleyhill@example.net,(514)567-3719x790,Davidview,current,HIGH
+TXN000393,CUST0063,9210.55,credit,2024-09-25 01:53:00,Manning-Guzman,success,Jack Cooley,juliebarnes@example.net,(362)667-6411,South Christina,salary,MEDIUM
+TXN000396,CUST0048,3031.9,debit,2024-12-03 15:01:00,Jackson Inc,success,Gina Drake,shanerodgers@example.org,827.304.8925x61121,South Kimberlymouth,savings,LOW
+TXN000399,CUST0023,5359.75,credit,2024-09-25 04:15:00,"Turner, Christian and Hill",success,Julie Mckenzie,davidbullock@example.net,6515973024,East Jimmymouth,salary,MEDIUM
+TXN000405,CUST0006,11496.03,debit,2024-05-18 01:59:00,Miller Ltd,success,Robert Nelson,hawkinsapril@example.net,415.307.6158,Palmermouth,savings,HIGH
+TXN000406,CUST0088,46279.98,credit,2024-04-01 10:01:00,Richardson-Castillo,success,Katherine Johnson,ojimenez@example.com,834-504-6430x578,Lyonsside,salary,HIGH
+TXN000409,CUST0097,36989.86,credit,2024-09-13 23:22:00,"Parsons, Johnson and Cruz",success,Jeffrey Smith MD,ddonaldson@example.org,(816)564-2262,Schneiderfurt,savings,HIGH
+TXN000413,CUST0085,19009.83,debit,2024-05-06 22:04:00,Smith-Weaver,success,Richard Ford,quinnrodney@example.com,(383)377-5816x16051,North Annside,salary,HIGH
+TXN000414,CUST0035,7719.51,credit,2024-07-18 10:23:00,Ramirez LLC,success,Sharon Lawrence,kbrown@example.com,(232)781-7982x2739,Bakerstad,current,MEDIUM
+TXN000417,CUST0066,20408.13,credit,2024-02-15 11:35:00,Austin Group,success,Diana Williams,robert47@example.org,613-202-7349x104,Reesefurt,savings,HIGH
+TXN000420,CUST0049,8483.39,debit,2024-06-03 08:31:00,"Smith, Perez and Arroyo",success,Steven Howell,stephanie43@example.net,929-247-1093x06478,Lake Davidhaven,current,MEDIUM
+TXN000421,CUST0009,8368.7,debit,2024-08-03 09:30:00,Pierce PLC,success,Melissa Serrano,merrittjoshua@example.com,751-832-7610x1026,Lake Gary,salary,MEDIUM
+TXN000434,CUST0011,5477.38,credit,2024-12-02 21:22:00,"Lin, Young and Horne",success,Aaron Hall,timothyatkins@example.net,208-557-8886,West Joshuafurt,salary,MEDIUM
+TXN000435,CUST0083,30637.77,debit,2024-06-18 13:06:00,Stewart Group,success,Alexis Moore,amanda99@example.org,464.476.1873x04695,Allenside,current,HIGH
+TXN000437,CUST0099,33980.98,credit,2024-06-25 00:30:00,Smith and Sons,success,Peter Ellison,xwatson@example.org,751-446-8934x793,North Mackenzie,current,HIGH
+TXN000440,CUST0013,21913.92,debit,2024-06-12 02:19:00,Graham-Simmons,success,Mary Dalton,andreastone@example.com,(864)848-1716x06785,Grahamshire,salary,HIGH
+TXN000441,CUST0091,5763.11,debit,2024-11-27 03:43:00,Mccoy-Ellison,success,Justin Green Jr.,vterry@example.com,(402)279-3109,New Danielle,salary,MEDIUM
+TXN000443,CUST0055,47923.55,credit,2024-07-26 20:11:00,Velazquez-Vincent,success,Patrick Hodges,kingrobin@example.com,+1-442-388-0894x154,Jeffreyport,current,HIGH
+TXN000444,CUST0082,32868.82,debit,2024-01-15 23:39:00,Simmons PLC,success,Paul Molina,howardmatthew@example.net,001-907-688-3016,North Drew,current,HIGH
+TXN000445,CUST0058,29614.24,debit,2024-01-03 22:13:00,"Carrillo, Smith and King",success,Philip Reynolds,lauren23@example.net,410-238-7914x100,South Kevinfort,current,HIGH
+TXN000450,CUST0091,40032.66,credit,2024-12-10 04:20:00,Page-Lewis,success,Justin Green Jr.,vterry@example.com,(402)279-3109,New Danielle,salary,HIGH
+TXN000452,CUST0050,20917.77,credit,2024-10-21 12:27:00,"Martin, Ellis and Wu",success,Angela Thompson,pmoore@example.com,294.437.5474x10066,Douglasview,current,HIGH
+TXN000462,CUST0045,43111.36,credit,2024-08-12 03:49:00,"Lewis, Leonard and Thompson",success,Eric Goodman,jennifermckenzie@example.org,7657567149,New Catherine,savings,HIGH
+TXN000466,CUST0074,13374.48,credit,2024-03-10 13:58:00,Thomas Inc,success,Michael Browning,jwright@example.net,895.662.4696,Reginaburgh,savings,HIGH
+TXN000467,CUST0036,43353.71,credit,2024-12-25 04:15:00,"Vang, Garcia and Crawford",success,Tiffany Hill,masseycourtney@example.net,501.451.8427x4790,Ramirezfort,savings,HIGH
+TXN000468,CUST0092,16111.61,credit,2024-12-12 12:31:00,"Brown, Farmer and Valentine",success,Jermaine Long,fernandezkristin@example.net,7932842681,North Daniel,salary,HIGH
+TXN000472,CUST0046,42506.81,debit,2024-04-21 13:52:00,"Cardenas, Cole and Goodman",success,Roy Harris,dawn38@example.net,(712)859-8970x12993,Mariafurt,savings,HIGH
+TXN000473,CUST0064,13434.16,debit,2024-06-21 17:36:00,"Houston, Bush and Howell",success,Christina Watkins,praymond@example.com,(759)891-7639x03230,South Christineland,current,HIGH
+TXN000474,CUST0073,42622.6,debit,2024-12-15 01:02:00,Murphy-Robertson,success,Amy Logan,morgancarroll@example.net,(393)700-7945,New Nicholaston,savings,HIGH
+TXN000475,CUST0081,39196.65,debit,2024-01-09 03:59:00,"Guzman, Cole and Harrell",success,Richard Rodgers,joe81@example.net,692-771-7906,New Chad,savings,HIGH
+TXN000476,CUST0057,22831.34,debit,2024-04-13 22:58:00,Butler and Sons,success,Jeffrey Shaffer,uwhite@example.com,613-430-2518x3672,East Donnabury,savings,HIGH
+TXN000480,CUST0013,64.3,debit,2024-02-09 04:37:00,Webster Group,success,Mary Dalton,andreastone@example.com,(864)848-1716x06785,Grahamshire,salary,LOW
+TXN000481,CUST0067,34002.34,credit,2024-01-05 22:21:00,"Williams, Bell and Nunez",success,Dean Walker,johughes@example.org,(528)636-7842,Nathanielland,salary,HIGH
+TXN000482,CUST0055,34704.61,debit,2024-02-06 07:24:00,Juarez Group,success,Patrick Hodges,kingrobin@example.com,+1-442-388-0894x154,Jeffreyport,current,HIGH
+TXN000484,CUST0018,19142.23,credit,2024-11-24 21:09:00,"Franco, Barnes and Anderson",success,Roger Huff,pwashington@example.org,690-693-5886x10124,Knoxborough,savings,HIGH
+TXN000485,CUST0068,28168.93,credit,2024-08-13 11:46:00,"Bird, Rodriguez and Allen",success,Christopher Roberts,connie21@example.org,495-397-9337,Lake Davidburgh,savings,HIGH
+TXN000486,CUST0081,37415.96,debit,2024-11-11 21:28:00,Smith-Nguyen,success,Richard Rodgers,joe81@example.net,692-771-7906,New Chad,savings,HIGH
+TXN000490,CUST0039,10280.23,credit,2024-07-19 09:41:00,"Moses, Cochran and Vargas",success,Jeffrey Lucas,wesleyhill@example.net,(514)567-3719x790,Davidview,current,HIGH
+TXN000495,CUST0065,14331.53,debit,2024-08-04 22:25:00,"Hudson, Garcia and Castillo",success,Adam Wyatt,grayandrew@example.com,001-519-245-2514x19742,East Janicestad,salary,HIGH
+TXN000496,CUST0082,26832.88,credit,2024-05-22 02:19:00,Martin-Brown,success,Paul Molina,howardmatthew@example.net,001-907-688-3016,North Drew,current,HIGH
+TXN000500,CUST0078,2760.88,credit,2024-03-02 00:45:00,Powers Group,success,Patricia Castaneda,charles79@example.com,001-514-327-2122x9178,Garzashire,current,LOW
+TXN000502,CUST0034,8356.48,credit,2024-05-17 23:56:00,"Sampson, Kidd and Bates",success,Scott Brown,caitlinhall@example.org,(827)482-2043x2121,Nelsonfurt,salary,MEDIUM
+TXN000503,CUST0099,44995.87,debit,2024-08-07 08:33:00,"Frazier, Black and Hunt",success,Peter Ellison,xwatson@example.org,751-446-8934x793,North Mackenzie,current,HIGH
+TXN000505,CUST0008,24985.5,credit,2024-07-07 05:16:00,Medina-Chase,success,Derek Mccoy,melissachapman@example.com,+1-369-247-3650x5862,Catherineside,savings,HIGH
+TXN000506,CUST0074,33709.28,credit,2024-04-26 23:32:00,Jones-Barron,success,Michael Browning,jwright@example.net,895.662.4696,Reginaburgh,savings,HIGH
+TXN000514,CUST0095,31139.65,debit,2024-07-07 18:31:00,Forbes-Moss,success,Tanya White,ayalapreston@example.net,929-590-6386x86836,Soniaborough,salary,HIGH
+TXN000516,CUST0004,11657.56,debit,2024-11-21 22:56:00,Massey Group,success,Alexandra Freeman,johnvalencia@example.net,519-240-0260,West Sharon,salary,HIGH
+TXN000518,CUST0031,20996.59,credit,2024-03-13 22:17:00,Nunez-Martin,success,Gabriela Gonzalez,tammyandrews@example.org,658.344.0836,North Rebeccahaven,current,HIGH
+TXN000522,CUST0051,35039.27,debit,2024-06-11 14:17:00,Hubbard-Lambert,success,Logan Bowman,randolphderrick@example.com,626.602.7782x8294,East Robert,salary,HIGH
+TXN000523,CUST0010,47178.3,credit,2024-10-26 03:09:00,"Mcmillan, Lee and Price",success,Hannah Watkins,dakotahays@example.com,001-455-951-3059x47970,South Catherineland,savings,HIGH
+TXN000525,CUST0099,10389.73,debit,2024-08-25 08:54:00,Kelly-Turner,success,Peter Ellison,xwatson@example.org,751-446-8934x793,North Mackenzie,current,HIGH
+TXN000526,CUST0012,7889.19,debit,2024-12-26 22:38:00,Perkins LLC,success,Miss Rachel Wilcox,ronaldjohnson@example.net,+1-925-926-5386,Melissaborough,salary,MEDIUM
+TXN000527,CUST0028,41797.88,debit,2024-03-16 02:45:00,"Gonzalez, Hall and Ray",success,Kevin Wolf,rknox@example.org,2052994178,East Thomaschester,salary,HIGH
+TXN000528,CUST0046,19818.26,credit,2024-12-12 09:16:00,Martinez-Murray,success,Roy Harris,dawn38@example.net,(712)859-8970x12993,Mariafurt,savings,HIGH
+TXN000529,CUST0004,47605.31,debit,2024-10-11 23:35:00,Fletcher PLC,success,Alexandra Freeman,johnvalencia@example.net,519-240-0260,West Sharon,salary,HIGH
+TXN000530,CUST0013,23107.54,credit,2024-03-03 00:03:00,"Matthews, Walls and West",success,Mary Dalton,andreastone@example.com,(864)848-1716x06785,Grahamshire,salary,HIGH
+TXN000532,CUST0011,29120.37,debit,2024-02-08 00:04:00,"Warner, Taylor and Hopkins",success,Aaron Hall,timothyatkins@example.net,208-557-8886,West Joshuafurt,salary,HIGH
+TXN000533,CUST0083,22177.13,credit,2024-02-17 10:07:00,"Myers, Beck and Bolton",success,Alexis Moore,amanda99@example.org,464.476.1873x04695,Allenside,current,HIGH
+TXN000536,CUST0058,44172.36,credit,2024-11-10 19:39:00,Rhodes Group,success,Philip Reynolds,lauren23@example.net,410-238-7914x100,South Kevinfort,current,HIGH
+TXN000537,CUST0083,14762.31,debit,2024-10-08 15:03:00,Hansen Group,success,Alexis Moore,amanda99@example.org,464.476.1873x04695,Allenside,current,HIGH
+TXN000547,CUST0073,7113.69,credit,2024-09-09 17:19:00,Turner Group,success,Amy Logan,morgancarroll@example.net,(393)700-7945,New Nicholaston,savings,MEDIUM
+TXN000548,CUST0063,1907.81,credit,2024-04-29 19:14:00,Williams Inc,success,Jack Cooley,juliebarnes@example.net,(362)667-6411,South Christina,salary,LOW
+TXN000549,CUST0068,23904.67,debit,2024-11-10 06:51:00,Reed-Brown,success,Christopher Roberts,connie21@example.org,495-397-9337,Lake Davidburgh,savings,HIGH
+TXN000554,CUST0041,8718.39,debit,2024-04-24 21:37:00,Elliott Group,success,Anthony Watson,butlergloria@example.net,846.618.3114x505,South Meagan,current,MEDIUM
+TXN000555,CUST0049,15348.09,debit,2024-03-06 05:46:00,Brooks-Hunt,success,Steven Howell,stephanie43@example.net,929-247-1093x06478,Lake Davidhaven,current,HIGH
+TXN000558,CUST0019,16565.11,credit,2024-05-01 11:20:00,"Mueller, Robles and Camacho",success,Patrick Adkins,luke61@example.com,5964609079,East Terribury,savings,HIGH
+TXN000560,CUST0043,22337.03,debit,2024-04-17 07:44:00,Lee-Jackson,success,Karen Suarez,ashleegriffin@example.com,(210)297-2821,Port Katherinemouth,savings,HIGH
+TXN000567,CUST0091,1559.35,credit,2024-11-06 13:10:00,Martin PLC,success,Justin Green Jr.,vterry@example.com,(402)279-3109,New Danielle,salary,LOW
+TXN000569,CUST0094,27010.87,debit,2024-06-01 07:06:00,"Manning, Jones and Santos",success,Sheryl Fritz,scannon@example.com,546-220-4010x2769,New Andrewberg,salary,HIGH
+TXN000570,CUST0051,28592.77,debit,2024-03-19 01:23:00,"Anderson, Arnold and Morris",success,Logan Bowman,randolphderrick@example.com,626.602.7782x8294,East Robert,salary,HIGH
+TXN000571,CUST0055,4390.54,debit,2024-04-12 03:01:00,"White, Carlson and Cook",success,Patrick Hodges,kingrobin@example.com,+1-442-388-0894x154,Jeffreyport,current,LOW
+TXN000574,CUST0024,18557.32,debit,2024-07-08 05:28:00,Pierce-Nguyen,success,Erica Rojas,thomassmith@example.net,225.673.8737x785,Veronicafurt,savings,HIGH
+TXN000575,CUST0034,21992.62,debit,2024-04-25 08:36:00,Bright Ltd,success,Scott Brown,caitlinhall@example.org,(827)482-2043x2121,Nelsonfurt,salary,HIGH
+TXN000580,CUST0074,33879.97,credit,2024-03-02 14:11:00,Davis Ltd,success,Michael Browning,jwright@example.net,895.662.4696,Reginaburgh,savings,HIGH
+TXN000586,CUST0098,48241.93,credit,2024-02-24 18:49:00,"Rose, Pearson and Fowler",success,Drew Brown,michael59@example.org,508.568.3716,Glennville,current,HIGH
+TXN000591,CUST0039,15554.36,debit,2024-12-22 21:06:00,Moon Ltd,success,Jeffrey Lucas,wesleyhill@example.net,(514)567-3719x790,Davidview,current,HIGH
+TXN000594,CUST0095,24228.17,debit,2024-01-29 16:50:00,"Lee, Bailey and Boyd",success,Tanya White,ayalapreston@example.net,929-590-6386x86836,Soniaborough,salary,HIGH
+TXN000600,CUST0045,8184.05,debit,2024-12-18 02:18:00,"Stephens, Ramos and Jones",success,Eric Goodman,jennifermckenzie@example.org,7657567149,New Catherine,savings,MEDIUM
+TXN000603,CUST0002,23710.12,credit,2024-11-27 05:38:00,"Perkins, Schneider and Bush",success,Melissa Sanchez,hsalas@example.net,356.664.4165,East Travisville,savings,HIGH
+TXN000612,CUST0054,20235.9,credit,2024-10-25 22:36:00,"Sampson, Santana and Donovan",success,Misty James,melissa55@example.net,(225)516-0712x944,Moraleschester,salary,HIGH
+TXN000616,CUST0072,38148.28,credit,2024-12-14 10:41:00,"Werner, Butler and Burnett",success,Eric Diaz,tparrish@example.net,418-728-8722x804,New Samanthaport,current,HIGH
+TXN000619,CUST0075,29019.85,credit,2024-08-29 06:32:00,Knight Group,success,Erika Mccarty,shawnmccarthy@example.org,(517)912-5797,Shermanville,savings,HIGH
+TXN000620,CUST0088,19089.64,debit,2024-07-30 01:55:00,"Walton, Valencia and Pacheco",success,Katherine Johnson,ojimenez@example.com,834-504-6430x578,Lyonsside,salary,HIGH
+TXN000623,CUST0023,15677.57,credit,2024-01-03 14:17:00,"Elliott, Huang and Nguyen",success,Julie Mckenzie,davidbullock@example.net,6515973024,East Jimmymouth,salary,HIGH
+TXN000625,CUST0056,31678.04,debit,2024-08-07 15:24:00,"Barrett, Davis and Morgan",success,Patrick Solis,ballardsharon@example.net,471-469-7234,West Jerome,salary,HIGH
+TXN000627,CUST0025,905.63,credit,2024-11-16 23:15:00,Bell and Sons,success,Sharon Wilson,ugross@example.org,317-883-8709x47464,New Anthonyborough,salary,LOW
+TXN000631,CUST0063,17968.95,credit,2024-03-25 12:01:00,Wilson and Sons,success,Jack Cooley,juliebarnes@example.net,(362)667-6411,South Christina,salary,HIGH
+TXN000633,CUST0065,8457.55,debit,2024-12-30 20:50:00,Becker and Sons,success,Adam Wyatt,grayandrew@example.com,001-519-245-2514x19742,East Janicestad,salary,MEDIUM
+TXN000636,CUST0057,19018.89,debit,2024-08-30 22:09:00,Martin-Acosta,success,Jeffrey Shaffer,uwhite@example.com,613-430-2518x3672,East Donnabury,savings,HIGH
+TXN000637,CUST0089,34290.14,credit,2024-06-03 13:42:00,Anderson-Jones,success,Mitchell Adams,john56@example.org,304-771-5275x11764,East Davidshire,salary,HIGH
+TXN000642,CUST0043,11732.92,credit,2024-12-09 02:58:00,Ayala Group,success,Karen Suarez,ashleegriffin@example.com,(210)297-2821,Port Katherinemouth,savings,HIGH
+TXN000646,CUST0047,40081.79,debit,2024-08-06 23:07:00,"Thompson, Short and Silva",success,Sharon Gonzalez,sheena84@example.net,(438)755-5691,North Lorraineside,current,HIGH
+TXN000647,CUST0098,44515.7,credit,2024-03-11 21:41:00,"Rodriguez, Benitez and Myers",success,Drew Brown,michael59@example.org,508.568.3716,Glennville,current,HIGH
+TXN000657,CUST0089,35032.0,credit,2024-08-09 21:46:00,Jones-Davis,success,Mitchell Adams,john56@example.org,304-771-5275x11764,East Davidshire,salary,HIGH
+TXN000663,CUST0016,49033.73,credit,2024-02-22 12:26:00,Hale Group,success,April Cross,allenrobert@example.com,+1-324-472-3021x9574,Jenniferchester,current,HIGH
+TXN000665,CUST0066,28121.01,debit,2024-06-23 11:52:00,Dickerson-Reeves,success,Diana Williams,robert47@example.org,613-202-7349x104,Reesefurt,savings,HIGH
+TXN000670,CUST0096,36080.74,credit,2024-05-10 19:12:00,"Woods, Wheeler and Pierce",success,Maria Brooks,michellefigueroa@example.net,001-663-737-9296x71621,Lake Christopher,savings,HIGH
+TXN000671,CUST0016,46511.51,debit,2024-04-20 14:52:00,Knight LLC,success,April Cross,allenrobert@example.com,+1-324-472-3021x9574,Jenniferchester,current,HIGH
+TXN000678,CUST0098,12419.46,debit,2024-06-24 09:28:00,Krause Group,success,Drew Brown,michael59@example.org,508.568.3716,Glennville,current,HIGH
+TXN000684,CUST0037,43875.09,debit,2024-01-07 16:06:00,Moody PLC,success,Mary Torres,simmonsjoshua@example.com,+1-373-425-2156,Williamfort,savings,HIGH
+TXN000685,CUST0049,7274.88,credit,2024-04-12 08:48:00,Garcia Ltd,success,Steven Howell,stephanie43@example.net,929-247-1093x06478,Lake Davidhaven,current,MEDIUM
+TXN000688,CUST0087,36977.23,credit,2024-11-27 17:24:00,Baker Inc,success,Melinda Haney,andrewwilson@example.net,(821)738-4184x78296,Faulknermouth,salary,HIGH
+TXN000692,CUST0083,18393.38,credit,2024-04-09 09:28:00,Conway-Craig,success,Alexis Moore,amanda99@example.org,464.476.1873x04695,Allenside,current,HIGH
+TXN000693,CUST0088,3732.71,credit,2024-09-20 03:24:00,Phillips-Everett,success,Katherine Johnson,ojimenez@example.com,834-504-6430x578,Lyonsside,salary,LOW
+TXN000700,CUST0038,10930.08,debit,2024-10-14 20:00:00,"Gonzalez, Clark and Silva",success,Michael Nguyen,stephenschristine@example.com,5295163352,Nicoleton,salary,HIGH
+TXN000706,CUST0009,10546.97,credit,2024-12-16 13:53:00,"Wright, Bennett and Stanley",success,Melissa Serrano,merrittjoshua@example.com,751-832-7610x1026,Lake Gary,salary,HIGH
+TXN000708,CUST0020,1197.41,debit,2024-01-20 02:04:00,King and Sons,success,Erika Cline,srobertson@example.org,+1-211-385-5624x7652,Mannstad,savings,LOW
+TXN000711,CUST0087,5924.11,credit,2024-11-24 23:39:00,Davidson-Parker,success,Melinda Haney,andrewwilson@example.net,(821)738-4184x78296,Faulknermouth,salary,MEDIUM
+TXN000714,CUST0049,19761.71,credit,2024-08-30 05:34:00,Preston PLC,success,Steven Howell,stephanie43@example.net,929-247-1093x06478,Lake Davidhaven,current,HIGH
+TXN000716,CUST0094,32400.55,credit,2024-10-10 17:09:00,Smith LLC,success,Sheryl Fritz,scannon@example.com,546-220-4010x2769,New Andrewberg,salary,HIGH
+TXN000733,CUST0094,42859.64,credit,2024-08-25 16:32:00,"Sims, Parker and Daniels",success,Sheryl Fritz,scannon@example.com,546-220-4010x2769,New Andrewberg,salary,HIGH
+TXN000736,CUST0073,32974.07,credit,2024-09-04 11:02:00,Simpson-Garcia,success,Amy Logan,morgancarroll@example.net,(393)700-7945,New Nicholaston,savings,HIGH
+TXN000737,CUST0098,24387.23,credit,2024-05-15 11:14:00,"Lynch, Sharp and Brooks",success,Drew Brown,michael59@example.org,508.568.3716,Glennville,current,HIGH
+TXN000740,CUST0036,41745.26,debit,2024-10-23 17:36:00,"Smith, Summers and Castillo",success,Tiffany Hill,masseycourtney@example.net,501.451.8427x4790,Ramirezfort,savings,HIGH
+TXN000741,CUST0049,32687.23,debit,2024-10-27 20:57:00,Jones PLC,success,Steven Howell,stephanie43@example.net,929-247-1093x06478,Lake Davidhaven,current,HIGH
+TXN000743,CUST0063,39634.95,credit,2024-09-13 04:28:00,Collins Group,success,Jack Cooley,juliebarnes@example.net,(362)667-6411,South Christina,salary,HIGH
+TXN000744,CUST0030,3863.64,debit,2024-04-18 04:11:00,Davis PLC,success,Denise Davenport,david46@example.com,001-399-666-3876x177,New Judithmouth,salary,LOW
+TXN000746,CUST0093,5675.8,debit,2024-09-02 06:37:00,Dominguez-Williams,success,Jessica Perry,earlrobinson@example.net,(981)913-2705x3735,North Samantha,savings,MEDIUM
+TXN000748,CUST0076,8064.85,credit,2024-10-20 04:03:00,"Mitchell, Lopez and Snyder",success,William Clark,ashley56@example.com,591-281-7208,Zacharyland,current,MEDIUM
+TXN000749,CUST0034,46123.12,debit,2024-11-02 18:40:00,"Webb, Chavez and Davis",success,Scott Brown,caitlinhall@example.org,(827)482-2043x2121,Nelsonfurt,salary,HIGH
+TXN000751,CUST0061,43366.45,credit,2024-04-22 13:38:00,"Patrick, Bender and Hester",success,Brittney Gutierrez,richardkoch@example.org,7155345390,New Courtneyfort,current,HIGH
+TXN000753,CUST0022,36212.1,debit,2024-08-20 19:37:00,"Figueroa, Parsons and Turner",success,Craig French,stephaniealexander@example.net,209-237-4233,Clayview,salary,HIGH
+TXN000756,CUST0079,29994.69,credit,2024-02-17 15:42:00,"Nguyen, Tate and Morris",success,Laura Rivera,laurieshepherd@example.net,001-991-388-5033,Saraville,salary,HIGH
+TXN000758,CUST0054,18525.17,credit,2024-12-23 16:27:00,Ward LLC,success,Misty James,melissa55@example.net,(225)516-0712x944,Moraleschester,salary,HIGH
+TXN000762,CUST0053,12897.67,credit,2024-12-29 23:50:00,Baker LLC,success,Morgan Hunter,ewebb@example.net,+1-679-851-3540x18611,Bradleyberg,savings,HIGH
+TXN000768,CUST0100,35277.68,credit,2024-12-03 03:47:00,"Edwards, Murillo and Adams",success,Haley Wilson,peter76@example.com,+1-381-709-4197x04840,Rodgersborough,current,HIGH
+TXN000770,CUST0044,40044.68,credit,2024-03-23 12:40:00,Perry-Martin,success,Jason Hurley,gtapia@example.com,001-400-853-7015x45577,Port Kylehaven,current,HIGH
+TXN000771,CUST0012,41164.54,debit,2024-11-03 13:05:00,"Thomas, Yang and Tyler",success,Miss Rachel Wilcox,ronaldjohnson@example.net,+1-925-926-5386,Melissaborough,salary,HIGH
+TXN000773,CUST0052,30702.14,debit,2024-12-30 19:03:00,Ross-Keith,success,Tara Davis,davidjohnson@example.org,(656)838-4148x58367,Suttonland,current,HIGH
+TXN000775,CUST0037,9745.38,credit,2024-11-10 05:43:00,"Mcdonald, Kim and Meyers",success,Mary Torres,simmonsjoshua@example.com,+1-373-425-2156,Williamfort,savings,MEDIUM
+TXN000777,CUST0046,33486.41,debit,2024-10-27 06:33:00,Kennedy-Nguyen,success,Roy Harris,dawn38@example.net,(712)859-8970x12993,Mariafurt,savings,HIGH
+TXN000780,CUST0052,28749.59,debit,2024-03-30 13:32:00,Johnson-Elliott,success,Tara Davis,davidjohnson@example.org,(656)838-4148x58367,Suttonland,current,HIGH
+TXN000784,CUST0004,24103.69,debit,2024-02-04 12:40:00,Harmon-Smith,success,Alexandra Freeman,johnvalencia@example.net,519-240-0260,West Sharon,salary,HIGH
+TXN000787,CUST0087,37441.92,debit,2024-02-08 17:59:00,Smith-Frederick,success,Melinda Haney,andrewwilson@example.net,(821)738-4184x78296,Faulknermouth,salary,HIGH
+TXN000789,CUST0088,46513.46,credit,2024-09-12 23:12:00,Taylor-Morris,success,Katherine Johnson,ojimenez@example.com,834-504-6430x578,Lyonsside,salary,HIGH
+TXN000790,CUST0095,12110.41,debit,2024-04-15 07:12:00,Herrera LLC,success,Tanya White,ayalapreston@example.net,929-590-6386x86836,Soniaborough,salary,HIGH
+TXN000798,CUST0047,30642.78,debit,2024-04-05 17:16:00,"Spencer, Fuller and Reilly",success,Sharon Gonzalez,sheena84@example.net,(438)755-5691,North Lorraineside,current,HIGH
+TXN000801,CUST0024,28574.77,credit,2024-02-21 23:17:00,"Lewis, Lewis and Flynn",success,Erica Rojas,thomassmith@example.net,225.673.8737x785,Veronicafurt,savings,HIGH
+TXN000803,CUST0020,23654.62,credit,2024-03-31 13:31:00,Spencer and Sons,success,Erika Cline,srobertson@example.org,+1-211-385-5624x7652,Mannstad,savings,HIGH
+TXN000805,CUST0073,2394.99,credit,2024-12-19 05:03:00,"Lewis, Cummings and Stark",success,Amy Logan,morgancarroll@example.net,(393)700-7945,New Nicholaston,savings,LOW
+TXN000807,CUST0047,18021.73,debit,2024-06-25 00:26:00,"Benitez, Flores and Clark",success,Sharon Gonzalez,sheena84@example.net,(438)755-5691,North Lorraineside,current,HIGH
+TXN000815,CUST0058,20705.31,credit,2024-01-12 04:46:00,"Watson, Williams and Cantu",success,Philip Reynolds,lauren23@example.net,410-238-7914x100,South Kevinfort,current,HIGH
+TXN000816,CUST0085,12589.83,credit,2024-04-17 05:25:00,Stewart Group,success,Richard Ford,quinnrodney@example.com,(383)377-5816x16051,North Annside,salary,HIGH
+TXN000818,CUST0068,38252.17,credit,2024-02-23 08:39:00,Jackson-Johnson,success,Christopher Roberts,connie21@example.org,495-397-9337,Lake Davidburgh,savings,HIGH
+TXN000820,CUST0037,22163.59,credit,2024-03-08 16:53:00,Carter Ltd,success,Mary Torres,simmonsjoshua@example.com,+1-373-425-2156,Williamfort,savings,HIGH
+TXN000824,CUST0040,45447.07,debit,2024-10-03 07:51:00,Hoffman LLC,success,Caroline Anderson,kerri85@example.org,+1-974-576-4878,Crystaltown,current,HIGH
+TXN000825,CUST0057,15400.33,debit,2024-05-13 04:19:00,Flores-Ramirez,success,Jeffrey Shaffer,uwhite@example.com,613-430-2518x3672,East Donnabury,savings,HIGH
+TXN000832,CUST0035,20651.06,credit,2024-04-03 04:18:00,"Smith, Walker and Morgan",success,Sharon Lawrence,kbrown@example.com,(232)781-7982x2739,Bakerstad,current,HIGH
+TXN000834,CUST0025,16038.98,credit,2024-01-26 17:01:00,Miller-Lopez,success,Sharon Wilson,ugross@example.org,317-883-8709x47464,New Anthonyborough,salary,HIGH
+TXN000835,CUST0014,14112.91,credit,2024-08-12 23:00:00,Brady LLC,success,Andrew Mercado,glennadams@example.org,+1-421-881-3574x466,Larryton,savings,HIGH
+TXN000837,CUST0064,49898.19,debit,2024-12-22 01:21:00,"Owen, Parker and Day",success,Christina Watkins,praymond@example.com,(759)891-7639x03230,South Christineland,current,HIGH
+TXN000840,CUST0032,19246.05,debit,2024-05-06 23:02:00,Forbes-Camacho,success,Teresa Cooper,jennifer31@example.net,(651)808-1284x30751,West Billyland,savings,HIGH
+TXN000844,CUST0026,18027.73,credit,2024-12-07 06:07:00,Walker Ltd,success,Troy Olsen,brownivan@example.net,701.576.8321x7445,Joshuashire,savings,HIGH
+TXN000845,CUST0082,21713.74,credit,2024-03-26 08:37:00,Rivera and Sons,success,Paul Molina,howardmatthew@example.net,001-907-688-3016,North Drew,current,HIGH
+TXN000847,CUST0061,34423.44,credit,2024-07-09 02:15:00,Munoz-Ortiz,success,Brittney Gutierrez,richardkoch@example.org,7155345390,New Courtneyfort,current,HIGH
+TXN000850,CUST0072,39430.21,debit,2024-08-12 23:12:00,Black PLC,success,Eric Diaz,tparrish@example.net,418-728-8722x804,New Samanthaport,current,HIGH
+TXN000859,CUST0015,4821.85,credit,2024-01-23 04:11:00,Norris-Marquez,success,Austin Sharp,william24@example.org,2994879894,Stevenstad,salary,LOW
+TXN000862,CUST0092,3552.99,credit,2024-12-01 15:59:00,Johnson Group,success,Jermaine Long,fernandezkristin@example.net,7932842681,North Daniel,salary,LOW
+TXN000864,CUST0048,39714.54,credit,2024-11-11 08:33:00,Simpson LLC,success,Gina Drake,shanerodgers@example.org,827.304.8925x61121,South Kimberlymouth,savings,HIGH
+TXN000865,CUST0094,3528.7,debit,2024-02-09 06:33:00,Davenport-Bauer,success,Sheryl Fritz,scannon@example.com,546-220-4010x2769,New Andrewberg,salary,LOW
+TXN000873,CUST0001,36318.4,debit,2024-11-01 00:33:00,Williams Group,success,Mary Perry,nicholasreid@example.org,+1-755-699-3701x1818,Olsontown,salary,HIGH
+TXN000877,CUST0039,4604.34,debit,2024-10-18 06:46:00,Cook-Murphy,success,Jeffrey Lucas,wesleyhill@example.net,(514)567-3719x790,Davidview,current,LOW
+TXN000879,CUST0090,28815.86,credit,2024-10-31 20:19:00,Swanson Inc,success,Crystal Davis,cody89@example.com,+1-681-564-7462x765,West Dale,savings,HIGH
+TXN000881,CUST0045,43990.83,debit,2024-08-01 03:55:00,Marshall LLC,success,Eric Goodman,jennifermckenzie@example.org,7657567149,New Catherine,savings,HIGH
+TXN000882,CUST0096,32642.43,credit,2024-11-20 20:24:00,Rose-Vasquez,success,Maria Brooks,michellefigueroa@example.net,001-663-737-9296x71621,Lake Christopher,savings,HIGH
+TXN000886,CUST0019,6618.13,credit,2024-08-31 18:47:00,Rogers-Fox,success,Patrick Adkins,luke61@example.com,5964609079,East Terribury,savings,MEDIUM
+TXN000891,CUST0047,17421.91,debit,2024-06-25 19:41:00,Jennings-Hughes,success,Sharon Gonzalez,sheena84@example.net,(438)755-5691,North Lorraineside,current,HIGH
+TXN000892,CUST0099,15247.89,debit,2024-11-11 14:39:00,"Garcia, Smith and Goodwin",success,Peter Ellison,xwatson@example.org,751-446-8934x793,North Mackenzie,current,HIGH
+TXN000893,CUST0057,2253.43,credit,2024-04-12 21:23:00,Bowman LLC,success,Jeffrey Shaffer,uwhite@example.com,613-430-2518x3672,East Donnabury,savings,LOW
+TXN000894,CUST0097,36427.05,credit,2024-02-27 23:03:00,Newton Ltd,success,Jeffrey Smith MD,ddonaldson@example.org,(816)564-2262,Schneiderfurt,savings,HIGH
+TXN000895,CUST0080,46337.22,debit,2024-01-08 10:44:00,"Taylor, Henderson and York",success,Linda Washington,laurameyers@example.net,771.670.4744x4356,Port Gregory,current,HIGH
+TXN000906,CUST0046,17775.35,debit,2024-04-30 16:17:00,Padilla-Payne,success,Roy Harris,dawn38@example.net,(712)859-8970x12993,Mariafurt,savings,HIGH
+TXN000907,CUST0081,12891.39,debit,2024-01-16 17:17:00,Ayala Ltd,success,Richard Rodgers,joe81@example.net,692-771-7906,New Chad,savings,HIGH
+TXN000909,CUST0049,26040.69,credit,2024-08-01 07:36:00,"Anderson, Weaver and Smith",success,Steven Howell,stephanie43@example.net,929-247-1093x06478,Lake Davidhaven,current,HIGH
+TXN000910,CUST0055,48527.15,debit,2024-08-17 17:08:00,"Jones, Dorsey and Davis",success,Patrick Hodges,kingrobin@example.com,+1-442-388-0894x154,Jeffreyport,current,HIGH
+TXN000913,CUST0021,15881.64,credit,2024-04-04 10:53:00,Mcdaniel-Allen,success,Sheila Landry,trevor30@example.net,666-213-2521,West James,savings,HIGH
+TXN000915,CUST0096,46689.09,debit,2024-03-18 06:06:00,Hart PLC,success,Maria Brooks,michellefigueroa@example.net,001-663-737-9296x71621,Lake Christopher,savings,HIGH
+TXN000916,CUST0024,1319.65,debit,2024-11-06 18:39:00,Erickson-Collins,success,Erica Rojas,thomassmith@example.net,225.673.8737x785,Veronicafurt,savings,LOW
+TXN000918,CUST0018,25121.21,debit,2024-12-30 20:23:00,Knox LLC,success,Roger Huff,pwashington@example.org,690-693-5886x10124,Knoxborough,savings,HIGH
+TXN000919,CUST0050,24577.37,credit,2024-03-24 06:14:00,Hunt-Joseph,success,Angela Thompson,pmoore@example.com,294.437.5474x10066,Douglasview,current,HIGH
+TXN000928,CUST0079,45952.45,credit,2024-08-25 20:28:00,Butler-Anderson,success,Laura Rivera,laurieshepherd@example.net,001-991-388-5033,Saraville,salary,HIGH
+TXN000929,CUST0093,25037.88,credit,2024-10-26 22:34:00,"Hernandez, Holt and Bennett",success,Jessica Perry,earlrobinson@example.net,(981)913-2705x3735,North Samantha,savings,HIGH
+TXN000934,CUST0066,30607.51,credit,2024-07-12 17:24:00,Martinez-Sexton,success,Diana Williams,robert47@example.org,613-202-7349x104,Reesefurt,savings,HIGH
+TXN000935,CUST0099,8552.54,debit,2024-10-16 21:55:00,Johnson LLC,success,Peter Ellison,xwatson@example.org,751-446-8934x793,North Mackenzie,current,MEDIUM
+TXN000937,CUST0040,36510.79,debit,2024-05-27 20:11:00,Watson Group,success,Caroline Anderson,kerri85@example.org,+1-974-576-4878,Crystaltown,current,HIGH
+TXN000939,CUST0064,42772.0,credit,2024-11-07 15:15:00,James Ltd,success,Christina Watkins,praymond@example.com,(759)891-7639x03230,South Christineland,current,HIGH
+TXN000941,CUST0077,338.59,debit,2024-11-13 20:35:00,Martinez Ltd,success,Eric Haas,tylerward@example.com,001-298-544-5290,East Kara,current,LOW
+TXN000942,CUST0007,9250.15,credit,2024-11-30 11:02:00,"Hamilton, Wilson and Goodwin",success,Dawn Cunningham,sweeneynancy@example.com,960-749-9065,New Michaelhaven,savings,MEDIUM
+TXN000943,CUST0005,33353.16,debit,2024-06-18 02:03:00,"Merritt, Stevens and Bullock",success,Samantha Bush,aprilfleming@example.org,(660)305-3464,New Jeffrey,current,HIGH
+TXN000947,CUST0009,37924.51,credit,2024-05-29 15:08:00,Harvey-Greene,success,Melissa Serrano,merrittjoshua@example.com,751-832-7610x1026,Lake Gary,salary,HIGH
+TXN000948,CUST0089,42971.8,debit,2024-09-26 13:33:00,"Young, Young and Francis",success,Mitchell Adams,john56@example.org,304-771-5275x11764,East Davidshire,salary,HIGH
+TXN000953,CUST0064,40400.94,credit,2024-12-28 09:12:00,"Smith, Calderon and Alvarado",success,Christina Watkins,praymond@example.com,(759)891-7639x03230,South Christineland,current,HIGH
+TXN000966,CUST0031,18585.46,debit,2024-04-20 16:19:00,Rodgers-Ray,success,Gabriela Gonzalez,tammyandrews@example.org,658.344.0836,North Rebeccahaven,current,HIGH
+TXN000969,CUST0094,43695.22,debit,2024-06-16 04:49:00,"Hanson, Hicks and Meadows",success,Sheryl Fritz,scannon@example.com,546-220-4010x2769,New Andrewberg,salary,HIGH
+TXN000971,CUST0050,35686.73,credit,2024-01-03 09:59:00,Wood Inc,success,Angela Thompson,pmoore@example.com,294.437.5474x10066,Douglasview,current,HIGH
+TXN000972,CUST0088,42407.72,credit,2024-06-19 14:56:00,"Keith, Moyer and James",success,Katherine Johnson,ojimenez@example.com,834-504-6430x578,Lyonsside,salary,HIGH
+TXN000975,CUST0069,15964.3,debit,2024-12-09 03:17:00,"Baldwin, Huber and Atkins",success,Michael Wilkinson,willisjonathan@example.com,001-275-244-4959,Moodymouth,savings,HIGH
+TXN000976,CUST0021,13689.11,credit,2024-11-14 17:32:00,Johns Ltd,success,Sheila Landry,trevor30@example.net,666-213-2521,West James,savings,HIGH
+TXN000980,CUST0007,5305.29,credit,2024-02-14 13:25:00,Mathews-Harris,success,Dawn Cunningham,sweeneynancy@example.com,960-749-9065,New Michaelhaven,savings,MEDIUM
+TXN000982,CUST0026,35647.81,credit,2024-08-26 18:08:00,Johnson-Trujillo,success,Troy Olsen,brownivan@example.net,701.576.8321x7445,Joshuashire,savings,HIGH
+TXN000986,CUST0043,39441.05,debit,2024-08-20 15:01:00,"King, Hayes and Bean",success,Karen Suarez,ashleegriffin@example.com,(210)297-2821,Port Katherinemouth,savings,HIGH
+TXN000988,CUST0078,28738.17,credit,2024-07-26 22:50:00,Fisher-Ryan,success,Patricia Castaneda,charles79@example.com,001-514-327-2122x9178,Garzashire,current,HIGH
+TXN000994,CUST0042,27758.83,debit,2024-03-31 09:25:00,"Clark, Warren and Wilson",success,Joshua Carroll,jclark@example.com,556.851.1829,New Sandra,savings,HIGH
+TXN000996,CUST0008,4535.74,credit,2024-10-24 20:51:00,"Johnson, Hunt and Esparza",success,Derek Mccoy,melissachapman@example.com,+1-369-247-3650x5862,Catherineside,savings,LOW

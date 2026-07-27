@@ -1,0 +1,1001 @@
+transaction_id,customer_id,amount,type,timestamp,merchant,status
+TXN000001,CUST0082,34411.22,credit,2024-12-16 10:53:00,Gutierrez and Sons,success
+TXN000002,CUST0030,41091.91,debit,2024-07-24 08:04:00,Christensen PLC,success
+TXN000003,CUST0073,43819.62,debit,2024-04-18 20:31:00,Wilson LLC,failed
+TXN000004,CUST0083,22948.0,debit,2024-03-12 07:47:00,"Vaughn, Jones and Wong",pending
+TXN000005,CUST0069,13144.45,debit,2024-10-25 12:23:00,Church LLC,success
+TXN000006,CUST0018,25481.22,credit,2024-01-25 03:09:00,Smith Inc,pending
+TXN000007,CUST0021,39606.05,debit,2024-11-01 02:24:00,Jordan-Collins,failed
+TXN000008,CUST0077,49806.11,debit,2024-10-10 00:43:00,"Gibson, Mccullough and Pierce",pending
+TXN000009,CUST0015,34088.7,debit,2024-11-24 10:07:00,"Ortiz, Williams and Mccoy",failed
+TXN000010,CUST0056,7916.31,credit,2024-05-14 16:48:00,"Keith, Nunez and Hubbard",success
+TXN000011,CUST0065,45632.27,debit,2024-11-23 16:38:00,Wilson Ltd,success
+TXN000012,CUST0020,18701.95,credit,2024-10-03 16:58:00,Johnson-Caldwell,success
+TXN000013,CUST0077,16214.56,credit,2024-02-27 11:56:00,Trujillo-Mckenzie,failed
+TXN000014,CUST0031,2905.68,credit,2024-02-13 23:31:00,"Thompson, Grant and Rose",success
+TXN000015,CUST0098,26639.98,credit,2024-03-06 21:30:00,"Hernandez, Horn and Brown",pending
+TXN000016,CUST0022,13260.18,debit,2024-04-18 17:48:00,Davis Inc,pending
+TXN000017,CUST0089,10065.54,debit,2024-07-23 21:41:00,Brown-Winters,failed
+TXN000018,CUST0057,44981.71,debit,2024-03-02 07:14:00,"Butler, Edwards and Ortiz",success
+TXN000019,CUST0044,1061.5,credit,2024-10-28 07:00:00,Crawford Group,success
+TXN000020,CUST0091,31558.84,credit,2024-02-04 01:55:00,Sutton Inc,failed
+TXN000021,CUST0010,25712.66,debit,2024-12-08 15:13:00,Reid PLC,pending
+TXN000022,CUST0017,36170.39,debit,2024-05-04 15:51:00,Beltran Group,failed
+TXN000023,CUST0025,4725.35,debit,2024-06-30 13:26:00,"Mcdonald, Benjamin and Gordon",failed
+TXN000024,CUST0094,2718.02,credit,2024-02-01 12:46:00,Foster-Green,failed
+TXN000025,CUST0014,12440.33,credit,2024-10-01 14:08:00,Hill Inc,failed
+TXN000026,CUST0024,13934.47,credit,2024-02-08 14:51:00,Gonzalez Group,pending
+TXN000027,CUST0013,2538.91,credit,2024-02-17 07:10:00,Bailey-Turner,failed
+TXN000028,CUST0063,24073.11,debit,2024-01-31 05:24:00,"Huber, Zamora and Davis",success
+TXN000029,CUST0050,13267.5,debit,2024-05-26 13:44:00,"Fox, Allen and Terry",pending
+TXN000030,CUST0072,33096.95,debit,2024-03-20 06:18:00,Jones LLC,success
+TXN000031,CUST0008,28963.22,credit,2024-06-09 01:03:00,Austin Group,pending
+TXN000032,CUST0062,25147.49,credit,2024-01-30 16:05:00,Bell Inc,success
+TXN000033,CUST0009,29755.8,credit,2024-07-25 03:56:00,Joyce-Brown,pending
+TXN000034,CUST0032,28950.16,credit,2024-11-13 02:26:00,Glenn-Allen,pending
+TXN000035,CUST0075,28265.69,debit,2024-05-13 06:42:00,Brooks-Johnson,pending
+TXN000036,CUST0041,11941.91,debit,2024-03-08 21:41:00,Navarro-Tapia,failed
+TXN000037,CUST0059,15815.7,credit,2024-01-05 14:39:00,Carlson Ltd,pending
+TXN000038,CUST0013,3672.3,credit,2024-09-16 08:08:00,Atkins-Dennis,failed
+TXN000039,CUST0009,43964.72,debit,2024-05-25 05:28:00,Gould-Fitzpatrick,pending
+TXN000040,CUST0091,15132.83,credit,2024-12-07 17:19:00,"Underwood, Carter and Simmons",pending
+TXN000041,CUST0014,46947.11,credit,2024-05-15 03:56:00,"Gibson, Cooper and Boyd",success
+TXN000042,CUST0096,27665.65,debit,2024-05-24 19:13:00,Lee-Blake,pending
+TXN000043,CUST0044,10187.83,debit,2024-09-15 15:16:00,"Clark, Gallegos and Huerta",success
+TXN000044,CUST0012,31717.88,debit,2024-01-23 00:21:00,Daniels Inc,success
+TXN000045,CUST0082,48990.1,credit,2024-08-14 17:45:00,"Taylor, Bowers and Brooks",failed
+TXN000046,CUST0072,493.39,credit,2024-12-19 04:34:00,Brown-Smith,success
+TXN000047,CUST0048,29129.65,credit,2024-08-08 04:02:00,"Hall, Hamilton and Prince",failed
+TXN000048,CUST0047,44950.08,credit,2024-07-02 06:43:00,Mclaughlin-Stafford,success
+TXN000049,CUST0086,5148.65,debit,2024-11-13 23:09:00,Baldwin and Sons,success
+TXN000050,CUST0021,48810.54,credit,2024-07-30 00:11:00,Wilkinson-Holland,pending
+TXN000051,CUST0043,39121.5,debit,2024-12-08 23:51:00,Rodriguez Inc,success
+TXN000052,CUST0035,7968.3,credit,2024-07-14 01:54:00,Blevins and Sons,failed
+TXN000053,CUST0029,9986.65,debit,2024-06-28 09:52:00,Lewis Ltd,success
+TXN000054,CUST0029,1192.99,credit,2024-07-23 10:17:00,West-Gregory,success
+TXN000055,CUST0099,13963.46,debit,2024-12-13 17:21:00,"House, Moore and Campbell",success
+TXN000056,CUST0015,43853.15,debit,2024-04-01 18:16:00,Lee-Hall,success
+TXN000057,CUST0014,29832.6,debit,2024-06-09 13:38:00,Mclean Group,pending
+TXN000058,CUST0015,19265.92,credit,2024-05-10 01:45:00,Howell-Martin,failed
+TXN000059,CUST0001,26000.82,credit,2024-07-05 13:04:00,Ryan-Cox,pending
+TXN000060,CUST0043,31161.54,credit,2024-06-02 16:19:00,Mitchell and Sons,pending
+TXN000061,CUST0053,16315.88,debit,2024-10-10 04:12:00,Lawrence Group,failed
+TXN000062,CUST0086,47018.78,credit,2024-11-11 18:19:00,"Smith, Shah and Tate",failed
+TXN000063,CUST0071,41687.92,debit,2024-05-26 06:27:00,Baird Group,pending
+TXN000064,CUST0078,32738.73,debit,2024-08-14 14:43:00,Schwartz and Sons,success
+TXN000065,CUST0066,23664.58,credit,2024-12-03 02:18:00,"Rodriguez, Ruiz and Curtis",pending
+TXN000066,CUST0085,31650.71,debit,2024-02-17 07:43:00,Nguyen-Rosales,failed
+TXN000067,CUST0029,40330.08,credit,2024-01-13 01:15:00,"Johnson, Gordon and Graves",failed
+TXN000068,CUST0079,42488.39,credit,2024-08-21 13:56:00,Thomas-Anderson,pending
+TXN000069,CUST0074,9729.82,debit,2024-09-10 12:15:00,Johnson-Compton,success
+TXN000070,CUST0084,34384.24,credit,2024-08-05 07:11:00,Reyes-Morgan,pending
+TXN000071,CUST0067,23232.85,credit,2024-03-03 14:08:00,Silva Inc,failed
+TXN000072,CUST0086,26561.28,debit,2024-08-14 19:52:00,"Dodson, Patterson and Hunt",pending
+TXN000073,CUST0065,21342.77,debit,2024-03-22 23:55:00,Arnold-Moore,failed
+TXN000074,CUST0058,12966.99,credit,2024-11-22 08:49:00,"Armstrong, Branch and Jones",pending
+TXN000075,CUST0063,31341.15,debit,2024-08-13 02:45:00,"King, Turner and Delgado",failed
+TXN000076,CUST0031,13593.04,debit,2024-10-03 02:08:00,"Oliver, Anderson and Pace",success
+TXN000077,CUST0030,19157.93,credit,2024-12-27 06:04:00,Murray Inc,failed
+TXN000078,CUST0053,16550.76,debit,2024-07-31 01:13:00,Hayes-Weeks,failed
+TXN000079,CUST0050,45242.88,credit,2024-10-21 12:30:00,"Smith, Rivera and Collier",success
+TXN000080,CUST0046,14937.65,debit,2024-08-02 17:47:00,"Harris, Garrett and Murphy",pending
+TXN000081,CUST0070,39995.41,credit,2024-09-06 07:17:00,Ruiz Ltd,failed
+TXN000082,CUST0063,1460.95,debit,2024-12-08 21:51:00,"Williams, Rios and Olson",failed
+TXN000083,CUST0093,8260.59,debit,2024-03-06 19:34:00,Sullivan and Sons,success
+TXN000084,CUST0051,29598.72,credit,2024-02-12 20:27:00,"Davis, Washington and Ayers",success
+TXN000085,CUST0060,9094.63,debit,2024-07-13 10:13:00,Khan-Holmes,failed
+TXN000086,CUST0042,16881.65,debit,2024-05-22 13:16:00,"Williams, Grant and Stanley",success
+TXN000087,CUST0061,978.97,credit,2024-06-28 07:41:00,Beltran-Allen,success
+TXN000088,CUST0100,47864.71,credit,2024-01-16 07:12:00,Hernandez and Sons,success
+TXN000089,CUST0080,7627.59,credit,2024-08-30 21:07:00,"Elliott, Robinson and Hopkins",pending
+TXN000090,CUST0028,23257.05,debit,2024-07-07 05:38:00,"Rogers, Fernandez and Gardner",pending
+TXN000091,CUST0096,35920.68,credit,2024-06-08 03:37:00,Perry-Jones,success
+TXN000092,CUST0040,28794.08,debit,2024-07-22 22:12:00,Moyer Group,success
+TXN000093,CUST0076,34533.81,credit,2024-02-22 22:49:00,Hernandez PLC,failed
+TXN000094,CUST0088,30024.58,credit,2024-10-16 01:22:00,"Middleton, Martinez and Greer",pending
+TXN000095,CUST0055,33079.45,credit,2024-09-16 20:21:00,"Watson, Walls and Frazier",success
+TXN000096,CUST0054,41118.32,credit,2024-08-09 11:40:00,"Aguirre, Rivas and Hamilton",failed
+TXN000097,CUST0091,7658.03,credit,2024-09-24 20:17:00,"Pratt, Matthews and Bowen",pending
+TXN000098,CUST0069,38734.33,debit,2024-08-11 23:37:00,"Santos, Williamson and Watson",failed
+TXN000099,CUST0042,42587.14,credit,2024-05-22 14:15:00,Estrada-Mendez,failed
+TXN000100,CUST0073,30520.48,debit,2024-06-21 00:31:00,"Delgado, Hester and Bautista",failed
+TXN000101,CUST0024,24382.62,debit,2024-05-12 10:17:00,"Stewart, Macias and Taylor",pending
+TXN000102,CUST0090,44006.57,credit,2024-09-21 06:05:00,Weaver and Sons,success
+TXN000103,CUST0093,20327.34,credit,2024-12-19 15:41:00,"Fletcher, Hill and Nunez",pending
+TXN000104,CUST0063,22414.25,credit,2024-02-17 09:14:00,"Nguyen, Williamson and Oliver",failed
+TXN000105,CUST0089,12172.83,debit,2024-08-30 17:33:00,Morris-Blankenship,failed
+TXN000106,CUST0055,49831.61,debit,2024-06-29 22:29:00,Clay Group,failed
+TXN000107,CUST0040,12577.67,credit,2024-04-08 10:07:00,Patterson-Blake,pending
+TXN000108,CUST0069,47544.37,credit,2024-04-08 06:47:00,Shaw-Mccormick,failed
+TXN000109,CUST0036,36232.0,debit,2024-02-21 06:18:00,Rice PLC,success
+TXN000110,CUST0047,8980.28,credit,2024-12-28 17:08:00,Villarreal and Sons,failed
+TXN000111,CUST0006,48715.0,debit,2024-12-23 04:40:00,Alvarez PLC,failed
+TXN000112,CUST0014,43637.26,debit,2024-08-28 15:28:00,Hubbard and Sons,failed
+TXN000113,CUST0024,48275.23,debit,2024-09-01 03:52:00,Johnson LLC,success
+TXN000114,CUST0052,24592.41,credit,2024-03-18 04:51:00,Young Group,pending
+TXN000115,CUST0039,4268.19,credit,2024-03-01 17:48:00,Callahan LLC,failed
+TXN000116,CUST0078,29810.38,credit,2024-09-24 12:28:00,Jones Inc,failed
+TXN000117,CUST0039,43009.73,debit,2024-06-05 18:39:00,Martinez and Sons,success
+TXN000118,CUST0079,48005.84,credit,2024-04-16 20:13:00,Kelly Inc,failed
+TXN000119,CUST0085,4068.56,credit,2024-03-29 17:04:00,Lozano-Ross,success
+TXN000120,CUST0001,20431.79,debit,2024-05-29 01:14:00,"Knapp, Torres and Wade",failed
+TXN000121,CUST0091,14143.09,debit,2024-02-06 21:14:00,"Johnson, Tran and Lamb",failed
+TXN000122,CUST0081,29493.58,credit,2024-08-05 03:34:00,"Lewis, Eaton and Smith",success
+TXN000123,CUST0083,7457.98,debit,2024-03-13 02:03:00,Novak-Chandler,success
+TXN000124,CUST0040,29756.25,debit,2024-08-12 03:29:00,Reed Ltd,pending
+TXN000125,CUST0039,34989.69,debit,2024-09-13 17:31:00,Nelson-Russell,failed
+TXN000126,CUST0011,29905.85,debit,2024-06-14 19:16:00,Oconnor Group,success
+TXN000127,CUST0012,11453.93,credit,2024-12-10 08:36:00,"Mcgee, Thompson and Smith",success
+TXN000128,CUST0098,37815.88,debit,2024-09-22 20:28:00,Martin and Sons,failed
+TXN000129,CUST0024,49847.3,debit,2024-11-21 15:05:00,Jones-Hanson,failed
+TXN000130,CUST0045,20423.32,debit,2024-12-09 03:54:00,"Henry, Howard and Levine",success
+TXN000131,CUST0043,20588.14,debit,2024-05-27 21:25:00,Johnson-Mendez,pending
+TXN000132,CUST0005,22746.75,debit,2024-05-09 10:07:00,Reyes-Stewart,failed
+TXN000133,CUST0066,41248.11,credit,2024-12-02 17:29:00,Berger-Parrish,failed
+TXN000134,CUST0007,9387.25,debit,2024-11-14 15:40:00,Taylor-Perez,failed
+TXN000135,CUST0098,2590.07,debit,2024-10-08 04:59:00,Benjamin PLC,failed
+TXN000136,CUST0057,44043.52,debit,2024-03-03 00:40:00,"Wilkins, Gonzalez and Harris",pending
+TXN000137,CUST0031,35492.04,debit,2024-10-09 00:35:00,Wallace PLC,failed
+TXN000138,CUST0012,11242.79,credit,2024-08-24 03:41:00,"Pittman, Alvarez and Miller",success
+TXN000139,CUST0064,46633.33,debit,2024-09-17 22:17:00,Hunter-Reese,failed
+TXN000140,CUST0062,49012.43,credit,2024-08-21 17:09:00,Anderson Inc,failed
+TXN000141,CUST0025,46094.19,credit,2024-02-05 08:49:00,Pratt-Boyer,failed
+TXN000142,CUST0044,46713.08,debit,2024-01-02 09:46:00,Gordon-Collins,failed
+TXN000143,CUST0076,29000.37,debit,2024-03-17 14:34:00,"Mason, Dunn and Byrd",failed
+TXN000144,CUST0045,16628.67,debit,2024-08-21 10:55:00,"Franklin, Velazquez and Randolph",success
+TXN000145,CUST0090,11947.89,debit,2024-04-29 13:02:00,Adams-Coleman,failed
+TXN000146,CUST0096,23654.08,debit,2024-07-16 21:50:00,Harris-Lindsey,pending
+TXN000147,CUST0020,24771.48,credit,2024-03-05 16:37:00,Green-Eaton,failed
+TXN000148,CUST0013,43710.78,debit,2024-02-21 16:58:00,Diaz Group,failed
+TXN000149,CUST0002,36124.97,debit,2024-12-01 04:04:00,French Inc,failed
+TXN000150,CUST0034,16934.68,debit,2024-11-28 02:54:00,"Palmer, Thompson and Crosby",failed
+TXN000151,CUST0087,42968.52,debit,2024-06-11 20:45:00,Marquez Inc,failed
+TXN000152,CUST0070,1804.6,credit,2024-04-30 20:43:00,Marquez-Fitzgerald,failed
+TXN000153,CUST0030,37340.85,debit,2024-02-20 20:45:00,Stewart and Sons,success
+TXN000154,CUST0057,8326.58,debit,2024-01-15 01:20:00,Benitez-Elliott,success
+TXN000155,CUST0038,17929.58,debit,2024-03-15 07:33:00,Merritt-West,failed
+TXN000156,CUST0073,34093.2,credit,2024-03-28 05:05:00,Oliver-Smith,pending
+TXN000157,CUST0049,30989.32,credit,2024-09-11 18:09:00,Johnson-Walker,success
+TXN000158,CUST0060,31898.85,debit,2024-05-10 21:00:00,Jimenez-Burns,failed
+TXN000159,CUST0037,33883.77,credit,2024-02-07 14:22:00,Archer and Sons,pending
+TXN000160,CUST0039,31950.55,debit,2024-12-19 08:29:00,Nguyen-Fox,failed
+TXN000161,CUST0026,49968.68,debit,2024-02-24 07:24:00,"Herrera, Pearson and Hunter",pending
+TXN000162,CUST0046,28744.85,debit,2024-01-12 21:25:00,Brown PLC,failed
+TXN000163,CUST0002,28300.79,credit,2024-11-06 23:31:00,Hines Group,failed
+TXN000164,CUST0100,39945.02,debit,2024-04-22 20:12:00,Martin Ltd,pending
+TXN000165,CUST0033,33891.45,credit,2024-11-17 03:57:00,Reed-Simpson,pending
+TXN000166,CUST0083,1980.73,debit,2024-01-18 18:23:00,Murphy LLC,pending
+TXN000167,CUST0017,4515.77,debit,2024-06-16 23:26:00,"Doyle, Sanchez and Miller",success
+TXN000168,CUST0026,6616.67,debit,2024-09-28 16:58:00,"Gaines, Conley and Rose",failed
+TXN000169,CUST0022,12855.93,debit,2024-05-31 23:55:00,White LLC,failed
+TXN000170,CUST0015,23421.89,credit,2024-03-13 07:55:00,Evans Inc,pending
+TXN000171,CUST0093,33723.57,debit,2024-10-12 11:05:00,Sharp and Sons,failed
+TXN000172,CUST0002,13230.28,credit,2024-08-20 11:43:00,"Hardy, Atkinson and Newman",pending
+TXN000173,CUST0087,13115.45,debit,2024-11-22 11:06:00,Watkins-Harvey,pending
+TXN000174,CUST0030,23579.13,debit,2024-11-08 07:41:00,Hill Ltd,success
+TXN000175,CUST0082,41194.53,debit,2024-11-28 13:07:00,"Ashley, Brooks and Everett",success
+TXN000176,CUST0006,47313.61,debit,2024-09-09 03:06:00,Schneider PLC,success
+TXN000177,CUST0069,6791.85,debit,2024-07-08 21:47:00,Cervantes PLC,pending
+TXN000178,CUST0070,20962.15,credit,2024-07-31 20:06:00,Barker LLC,failed
+TXN000179,CUST0079,20411.71,debit,2024-01-17 22:23:00,Wilson PLC,success
+TXN000180,CUST0057,22240.35,credit,2024-07-04 03:43:00,Luna-Johnson,failed
+TXN000181,CUST0070,45085.79,debit,2024-02-01 12:17:00,Walker and Sons,success
+TXN000182,CUST0016,47451.05,debit,2024-02-16 21:13:00,"Bean, Meyers and Silva",pending
+TXN000183,CUST0082,29861.33,credit,2024-01-26 10:15:00,"Brooks, Yoder and Coleman",success
+TXN000184,CUST0073,10268.23,credit,2024-10-27 06:52:00,"Roberts, Lee and Baker",success
+TXN000185,CUST0043,38720.69,credit,2024-05-21 04:08:00,"Green, Golden and Kennedy",pending
+TXN000186,CUST0033,39927.71,credit,2024-12-04 00:08:00,Vazquez-Stevens,success
+TXN000187,CUST0046,39501.33,credit,2024-10-28 10:01:00,Jones and Sons,success
+TXN000188,CUST0034,2629.43,debit,2024-09-26 03:47:00,"Brown, Sanchez and Miller",success
+TXN000189,CUST0061,22419.28,debit,2024-09-19 18:06:00,"English, Cox and Conner",failed
+TXN000190,CUST0065,11085.27,credit,2024-12-03 16:19:00,Green and Sons,failed
+TXN000191,CUST0083,48201.67,credit,2024-09-02 12:27:00,Potter-Potter,pending
+TXN000192,CUST0014,24518.54,debit,2024-02-07 02:20:00,Hanson-Myers,pending
+TXN000193,CUST0019,3293.45,debit,2024-11-15 20:37:00,"Cox, Wright and English",pending
+TXN000194,CUST0092,16266.02,debit,2024-08-20 16:38:00,"Kerr, Smith and Martinez",failed
+TXN000195,CUST0013,39656.87,credit,2024-12-01 20:56:00,Huber-Cooper,pending
+TXN000196,CUST0093,43275.96,debit,2024-08-19 07:26:00,"Hunter, Brewer and Gonzalez",failed
+TXN000197,CUST0059,19942.52,credit,2024-06-09 13:20:00,"Tran, Ramirez and Young",pending
+TXN000198,CUST0033,18721.31,credit,2024-12-17 15:04:00,"Donaldson, Harris and Bailey",success
+TXN000199,CUST0011,4670.57,credit,2024-07-09 04:35:00,"Mitchell, Brown and Rose",success
+TXN000200,CUST0076,47831.66,debit,2024-12-09 03:26:00,Hill-Cummings,failed
+TXN000201,CUST0086,47057.08,debit,2024-01-27 09:38:00,Solomon and Sons,failed
+TXN000202,CUST0046,5188.99,credit,2024-03-20 21:30:00,David and Sons,success
+TXN000203,CUST0014,17512.2,debit,2024-02-28 08:36:00,Lopez-Porter,success
+TXN000204,CUST0055,42259.31,credit,2024-11-07 21:53:00,Buchanan PLC,pending
+TXN000205,CUST0035,1457.37,debit,2024-12-25 09:58:00,"Miller, Davis and Morris",failed
+TXN000206,CUST0045,315.23,credit,2024-10-16 21:25:00,Cunningham-Davis,success
+TXN000207,CUST0019,37051.04,credit,2024-02-16 23:33:00,"Garcia, Boyd and Garcia",success
+TXN000208,CUST0049,20997.43,debit,2024-03-21 11:19:00,Pitts-Graham,pending
+TXN000209,CUST0042,38844.01,credit,2024-01-27 04:10:00,Garcia Ltd,pending
+TXN000210,CUST0007,33701.7,debit,2024-08-14 21:27:00,Bradford-Dixon,failed
+TXN000211,CUST0078,22107.79,debit,2024-04-20 16:07:00,Walters-Davis,failed
+TXN000212,CUST0056,5553.38,debit,2024-09-26 21:19:00,Garcia-Smith,success
+TXN000213,CUST0029,19769.22,credit,2024-01-04 06:19:00,Shelton Ltd,success
+TXN000214,CUST0099,6870.37,debit,2024-05-28 10:07:00,"Edwards, Allison and Bowen",success
+TXN000215,CUST0064,37353.24,credit,2024-03-07 12:34:00,Fisher-White,pending
+TXN000216,CUST0030,25018.11,debit,2024-02-06 12:55:00,Bird Inc,pending
+TXN000217,CUST0006,21816.62,debit,2024-02-09 10:36:00,"Pitts, Peterson and Hurley",failed
+TXN000218,CUST0074,20227.1,debit,2024-05-28 03:25:00,Vazquez Inc,success
+TXN000219,CUST0042,8601.94,debit,2024-12-19 11:05:00,Cuevas and Sons,failed
+TXN000220,CUST0014,12173.39,debit,2024-09-25 02:25:00,"Simmons, Marsh and Alexander",failed
+TXN000221,CUST0096,16982.27,debit,2024-03-27 02:32:00,"Shelton, Schaefer and Romero",pending
+TXN000222,CUST0015,26534.93,credit,2024-06-27 11:46:00,Robles Group,pending
+TXN000223,CUST0019,11821.08,credit,2024-05-11 06:11:00,Arnold Group,pending
+TXN000224,CUST0020,38013.16,credit,2024-03-31 20:31:00,Kim-May,failed
+TXN000225,CUST0097,28191.14,debit,2024-12-14 18:41:00,"Little, Reilly and Kelly",pending
+TXN000226,CUST0080,16167.18,debit,2024-03-18 14:04:00,Bates-Wright,failed
+TXN000227,CUST0057,31572.94,debit,2024-10-29 01:22:00,Mack Ltd,pending
+TXN000228,CUST0010,15527.29,debit,2024-01-20 01:23:00,Odom Inc,failed
+TXN000229,CUST0010,32236.88,credit,2024-11-10 19:32:00,Barker PLC,failed
+TXN000230,CUST0060,29020.67,credit,2024-08-18 18:41:00,Solis-Haney,success
+TXN000231,CUST0042,30254.24,credit,2024-02-01 14:06:00,Dalton and Sons,failed
+TXN000232,CUST0092,4225.61,credit,2024-01-21 07:45:00,Lewis LLC,failed
+TXN000233,CUST0057,26208.19,credit,2024-07-05 11:58:00,"Ellis, Jimenez and Collins",failed
+TXN000234,CUST0050,20444.38,debit,2024-12-13 19:03:00,Rice Ltd,pending
+TXN000235,CUST0083,16739.12,debit,2024-02-18 17:43:00,"Kelley, Harper and Russell",failed
+TXN000236,CUST0037,12607.27,credit,2024-06-19 02:37:00,"Hood, Mcpherson and Odom",pending
+TXN000237,CUST0019,45838.16,debit,2024-12-01 22:42:00,"Franklin, Fuller and White",failed
+TXN000238,CUST0017,29756.11,credit,2024-06-07 17:24:00,Newman-Allison,pending
+TXN000239,CUST0043,40661.11,credit,2024-11-26 21:27:00,Jones and Sons,pending
+TXN000240,CUST0047,921.34,debit,2024-04-02 06:21:00,Williams Inc,failed
+TXN000241,CUST0025,11334.89,credit,2024-03-20 02:18:00,"Rush, Haynes and Morgan",success
+TXN000242,CUST0065,38546.03,credit,2024-12-04 10:56:00,Eaton-Lester,pending
+TXN000243,CUST0017,29866.35,credit,2024-03-24 05:53:00,Adams PLC,pending
+TXN000244,CUST0099,31240.78,credit,2024-08-12 01:26:00,Woodard Group,failed
+TXN000245,CUST0087,35982.09,debit,2024-11-08 09:48:00,"Chen, Kennedy and Butler",pending
+TXN000246,CUST0058,11707.81,credit,2024-06-07 15:57:00,Gamble and Sons,success
+TXN000247,CUST0048,33918.56,debit,2024-08-24 09:49:00,Hunter LLC,failed
+TXN000248,CUST0065,26377.71,credit,2024-04-12 19:08:00,Singleton-White,failed
+TXN000249,CUST0007,32062.54,debit,2024-10-10 03:45:00,Fischer-Carpenter,pending
+TXN000250,CUST0016,14260.3,credit,2024-05-19 14:57:00,"Shah, Galloway and Cowan",pending
+TXN000251,CUST0019,41554.03,credit,2024-04-23 14:56:00,Manning Ltd,failed
+TXN000252,CUST0004,20750.7,debit,2024-09-14 11:15:00,Mcmillan LLC,failed
+TXN000253,CUST0011,18751.88,credit,2024-06-12 03:53:00,Smith and Sons,pending
+TXN000254,CUST0084,16771.16,credit,2024-03-11 01:18:00,Miller PLC,failed
+TXN000255,CUST0090,41557.21,debit,2024-08-17 19:00:00,Anderson-Mueller,success
+TXN000256,CUST0003,12803.64,credit,2024-10-07 23:38:00,Shelton Group,pending
+TXN000257,CUST0055,5568.23,debit,2024-05-01 09:07:00,Giles-Moody,success
+TXN000258,CUST0031,20997.08,debit,2024-02-02 03:53:00,Berry-Chung,failed
+TXN000259,CUST0077,26807.33,credit,2024-03-14 09:27:00,Mcdonald and Sons,success
+TXN000260,CUST0079,17647.27,debit,2024-04-05 21:42:00,"Martin, Griffin and Mullins",success
+TXN000261,CUST0068,48732.98,credit,2024-09-26 17:32:00,Myers and Sons,pending
+TXN000262,CUST0071,1026.51,debit,2024-01-23 20:24:00,Reese PLC,failed
+TXN000263,CUST0033,37368.36,debit,2024-02-04 11:15:00,Baker Inc,pending
+TXN000264,CUST0085,31416.57,debit,2024-03-09 01:22:00,"Gaines, Fields and Harrison",pending
+TXN000265,CUST0044,40677.31,credit,2024-12-16 14:44:00,Proctor-Garrison,failed
+TXN000266,CUST0081,9122.08,credit,2024-02-02 22:49:00,"Adams, Preston and Shaw",failed
+TXN000267,CUST0005,14679.19,credit,2024-04-12 01:20:00,Johnson-Parks,failed
+TXN000268,CUST0066,19917.22,debit,2024-05-09 01:48:00,Carrillo and Sons,pending
+TXN000269,CUST0025,14312.68,credit,2024-12-01 10:17:00,Kim LLC,success
+TXN000270,CUST0048,21853.2,debit,2024-08-13 12:21:00,Morgan Ltd,success
+TXN000271,CUST0064,34606.5,debit,2024-09-22 08:51:00,"Brown, Mason and Jordan",success
+TXN000272,CUST0094,21230.74,debit,2024-11-04 05:34:00,Williams Group,failed
+TXN000273,CUST0042,5138.87,debit,2024-12-04 09:19:00,Richardson Ltd,failed
+TXN000274,CUST0078,35885.97,credit,2024-12-19 14:22:00,Phillips-Russell,failed
+TXN000275,CUST0006,36343.45,debit,2024-11-10 13:17:00,"Butler, Koch and Quinn",pending
+TXN000276,CUST0008,3761.31,debit,2024-07-05 16:51:00,Smith PLC,pending
+TXN000277,CUST0087,8007.74,credit,2024-03-14 19:43:00,"Thomas, Cole and Lowe",failed
+TXN000278,CUST0005,6320.24,credit,2024-11-26 11:23:00,Davis PLC,failed
+TXN000279,CUST0073,1628.94,credit,2024-12-13 14:23:00,"Jones, Jackson and Smith",failed
+TXN000280,CUST0057,38156.59,credit,2024-09-28 11:25:00,Harmon LLC,failed
+TXN000281,CUST0084,13941.7,credit,2024-01-14 23:11:00,Zuniga-Cobb,failed
+TXN000282,CUST0067,19355.5,credit,2024-05-14 08:45:00,Miles PLC,failed
+TXN000283,CUST0028,49818.29,debit,2024-12-21 15:12:00,"Patrick, Nunez and Schmidt",success
+TXN000284,CUST0018,42642.79,debit,2024-03-29 22:28:00,Arias-Vasquez,success
+TXN000285,CUST0088,48378.39,debit,2024-12-07 11:45:00,"Wilson, Williams and Valentine",success
+TXN000286,CUST0071,27113.15,debit,2024-03-21 22:45:00,"Roberts, Smith and Mccann",pending
+TXN000287,CUST0082,8712.81,debit,2024-09-17 07:07:00,Kemp Group,success
+TXN000288,CUST0018,11844.44,debit,2024-01-14 11:35:00,Moran and Sons,pending
+TXN000289,CUST0048,23375.62,credit,2024-11-09 02:04:00,"Carson, Williams and Morgan",failed
+TXN000290,CUST0051,49979.76,debit,2024-09-26 13:49:00,Chan Group,failed
+TXN000291,CUST0074,3696.8,debit,2024-11-24 02:28:00,"Garcia, Hinton and Mckinney",failed
+TXN000292,CUST0088,25872.83,credit,2024-10-09 20:37:00,Rios-Wilkins,success
+TXN000293,CUST0099,48313.57,debit,2024-09-14 01:53:00,Long Inc,success
+TXN000294,CUST0067,7659.24,credit,2024-03-23 10:59:00,Coleman-Burnett,pending
+TXN000295,CUST0029,17307.69,debit,2024-02-10 08:12:00,Kelly-Rose,pending
+TXN000296,CUST0071,13729.81,debit,2024-11-10 17:05:00,Cook-Rodriguez,pending
+TXN000297,CUST0083,8440.11,credit,2024-03-28 21:39:00,Evans-Moore,pending
+TXN000298,CUST0078,16887.6,credit,2024-01-15 02:02:00,Salinas-Woods,pending
+TXN000299,CUST0099,28842.79,credit,2024-10-19 13:39:00,"Clayton, Peterson and Fowler",pending
+TXN000300,CUST0004,24906.92,debit,2024-11-24 09:30:00,"Baldwin, Johnson and Freeman",success
+TXN000301,CUST0088,20310.57,debit,2024-02-07 22:03:00,"Bell, Hernandez and Rojas",success
+TXN000302,CUST0057,20786.93,debit,2024-04-14 10:38:00,"Turner, Murphy and Anderson",success
+TXN000303,CUST0041,43075.64,debit,2024-06-25 12:08:00,Hoover-Taylor,failed
+TXN000304,CUST0066,28086.94,debit,2024-05-03 14:07:00,Olson Ltd,failed
+TXN000305,CUST0058,12403.46,credit,2024-01-26 09:24:00,"Cook, Mitchell and Molina",pending
+TXN000306,CUST0054,12421.03,credit,2024-06-16 18:46:00,"Kramer, Mendez and Howard",failed
+TXN000307,CUST0025,38158.44,debit,2024-09-20 14:31:00,Shelton-Blake,failed
+TXN000308,CUST0064,1168.58,debit,2024-09-15 14:15:00,Fuller-Jackson,success
+TXN000309,CUST0075,17651.23,credit,2024-05-24 15:38:00,Garcia-Ellis,pending
+TXN000310,CUST0087,23534.64,credit,2024-02-25 13:08:00,"Daniels, Davis and Rivas",failed
+TXN000311,CUST0094,18295.22,debit,2024-07-06 01:25:00,"Gonzalez, Castro and Cardenas",success
+TXN000312,CUST0073,28095.23,debit,2024-10-10 09:04:00,"Lin, Schwartz and Ramsey",failed
+TXN000313,CUST0065,22523.22,debit,2024-11-15 21:39:00,Diaz-Zuniga,success
+TXN000314,CUST0017,48754.39,debit,2024-07-10 10:35:00,Miller-Fuller,failed
+TXN000315,CUST0097,7221.93,debit,2024-09-13 01:02:00,Cline-Love,success
+TXN000316,CUST0018,35682.46,debit,2024-09-22 14:09:00,Lopez PLC,pending
+TXN000317,CUST0066,6997.65,debit,2024-03-24 12:39:00,Montgomery Ltd,pending
+TXN000318,CUST0039,29690.3,debit,2024-12-28 18:19:00,"Bass, Hernandez and Washington",failed
+TXN000319,CUST0003,18424.21,credit,2024-08-01 18:19:00,"Nelson, Santos and Little",pending
+TXN000320,CUST0089,31466.73,debit,2024-05-15 20:50:00,"Colon, Hutchinson and Marquez",pending
+TXN000321,CUST0074,11384.89,credit,2024-10-25 15:10:00,"Johnson, Sandoval and Gilmore",pending
+TXN000322,CUST0081,36061.93,debit,2024-03-16 21:15:00,Houston-Wade,success
+TXN000323,CUST0074,47410.78,credit,2024-04-07 00:28:00,Matthews PLC,failed
+TXN000324,CUST0054,7580.05,credit,2024-07-29 16:49:00,Ferguson-Church,pending
+TXN000325,CUST0061,43642.16,credit,2024-12-27 04:33:00,Wallace LLC,success
+TXN000326,CUST0072,16259.23,debit,2024-09-26 12:20:00,Martin-Taylor,success
+TXN000327,CUST0059,45607.09,debit,2024-10-06 11:43:00,Norman-Fields,pending
+TXN000328,CUST0088,32169.02,debit,2024-11-08 15:12:00,Johnson Inc,success
+TXN000329,CUST0036,27908.75,credit,2024-06-01 09:45:00,Griffin-Adams,success
+TXN000330,CUST0089,35252.36,debit,2024-09-02 11:35:00,Robles-Lee,pending
+TXN000331,CUST0036,14396.59,debit,2024-07-21 11:49:00,Dougherty and Sons,success
+TXN000332,CUST0038,2112.9,credit,2024-06-26 14:41:00,Alvarez-Torres,failed
+TXN000333,CUST0096,23959.17,credit,2024-10-02 08:59:00,Wolf Group,pending
+TXN000334,CUST0090,13588.36,credit,2024-11-11 23:37:00,Miller-Hinton,success
+TXN000335,CUST0032,2547.76,credit,2024-11-22 07:03:00,Logan-Duffy,success
+TXN000336,CUST0053,16521.38,debit,2024-02-21 21:49:00,"Guerrero, Levy and Campbell",success
+TXN000337,CUST0001,48226.29,credit,2024-07-27 20:59:00,Richardson-Olson,failed
+TXN000338,CUST0062,32530.43,debit,2024-06-13 09:41:00,Perez Inc,success
+TXN000339,CUST0099,4482.14,credit,2024-09-30 23:46:00,Baxter-Salas,success
+TXN000340,CUST0023,20900.07,credit,2024-01-19 12:50:00,Cain-Moody,failed
+TXN000341,CUST0024,46831.07,debit,2024-01-20 00:19:00,Walker-Gilbert,pending
+TXN000342,CUST0078,5373.96,debit,2024-05-25 14:41:00,"Williams, Beasley and Lynch",pending
+TXN000343,CUST0068,24700.68,credit,2024-09-15 14:17:00,"Wong, Pope and Armstrong",success
+TXN000344,CUST0015,16540.9,debit,2024-11-27 08:45:00,Gonzalez PLC,success
+TXN000345,CUST0002,36833.53,debit,2024-10-17 21:48:00,Dennis Inc,success
+TXN000346,CUST0023,30551.62,debit,2024-08-06 16:20:00,Wu-Jones,success
+TXN000347,CUST0052,33466.1,credit,2024-03-12 15:20:00,"Sweeney, Barnett and Smith",success
+TXN000348,CUST0001,13046.66,credit,2024-08-16 08:21:00,Parks and Sons,failed
+TXN000349,CUST0075,36146.9,credit,2024-05-13 20:23:00,"Bowers, Schmidt and Baker",pending
+TXN000350,CUST0031,3115.6,credit,2024-08-26 09:10:00,"Frank, Stewart and Williams",failed
+TXN000351,CUST0088,25131.0,debit,2024-12-19 03:40:00,"Strickland, Reynolds and Ward",failed
+TXN000352,CUST0048,30735.13,credit,2024-03-09 15:09:00,Clark Ltd,failed
+TXN000353,CUST0096,49442.01,debit,2024-07-31 22:35:00,Smith-Hunt,failed
+TXN000354,CUST0097,26880.51,credit,2024-05-06 21:48:00,Roberts-Fuller,pending
+TXN000355,CUST0011,26280.08,debit,2024-02-09 18:07:00,"Taylor, Carter and Ballard",success
+TXN000356,CUST0071,45145.38,credit,2024-10-20 17:09:00,Cole LLC,success
+TXN000357,CUST0042,42725.76,debit,2024-02-29 21:13:00,Grant PLC,pending
+TXN000358,CUST0075,24446.51,debit,2024-01-29 14:08:00,Crosby and Sons,pending
+TXN000359,CUST0054,22845.36,credit,2024-10-13 14:43:00,Duncan-Perry,failed
+TXN000360,CUST0093,1098.31,debit,2024-01-02 23:13:00,Harris and Sons,pending
+TXN000361,CUST0010,2274.04,debit,2024-12-24 02:34:00,Humphrey-Nelson,success
+TXN000362,CUST0009,49307.0,debit,2024-01-17 09:26:00,Ortiz-Lee,success
+TXN000363,CUST0099,6780.09,debit,2024-07-10 12:28:00,Mercado-Walker,failed
+TXN000364,CUST0049,4021.7,credit,2024-11-30 11:07:00,"Myers, Crane and Moore",success
+TXN000365,CUST0069,19659.0,credit,2024-04-24 00:48:00,"Smith, Alvarado and Harrison",success
+TXN000366,CUST0039,23155.57,debit,2024-09-29 12:52:00,"Scott, Fowler and Greene",success
+TXN000367,CUST0032,23036.66,credit,2024-05-21 06:59:00,"Ramirez, Smith and Kennedy",pending
+TXN000368,CUST0098,5651.1,debit,2024-11-10 00:15:00,Jimenez LLC,success
+TXN000369,CUST0009,5053.83,credit,2024-08-16 19:43:00,Crawford-Lane,pending
+TXN000370,CUST0007,12244.26,credit,2024-07-24 14:14:00,Roberts and Sons,pending
+TXN000371,CUST0028,37721.74,credit,2024-03-12 16:18:00,Lamb Ltd,success
+TXN000372,CUST0094,28809.76,debit,2024-05-01 09:56:00,Chen Group,success
+TXN000373,CUST0085,26067.34,debit,2024-06-02 08:03:00,"Thompson, Hill and Johnson",pending
+TXN000374,CUST0076,43986.9,credit,2024-11-16 21:27:00,Allen-Smith,pending
+TXN000375,CUST0064,2353.74,debit,2024-11-25 21:24:00,Riley-Key,pending
+TXN000376,CUST0041,34818.46,debit,2024-03-17 09:24:00,Evans PLC,success
+TXN000377,CUST0097,26901.03,credit,2024-04-25 09:54:00,Turner Group,pending
+TXN000378,CUST0019,40290.75,credit,2024-10-14 13:26:00,Duncan PLC,pending
+TXN000379,CUST0068,6713.3,credit,2024-05-10 06:21:00,Vargas PLC,pending
+TXN000380,CUST0011,46112.08,debit,2024-02-17 17:46:00,Walsh-Ibarra,success
+TXN000381,CUST0007,13430.39,credit,2024-02-07 06:51:00,"Jones, Cross and Galvan",pending
+TXN000382,CUST0093,33575.81,credit,2024-09-02 06:55:00,"Bender, Mclean and Davis",failed
+TXN000383,CUST0039,47851.42,credit,2024-04-18 06:47:00,Freeman-Roman,success
+TXN000384,CUST0096,49978.6,debit,2024-05-04 22:38:00,Brown-Dean,pending
+TXN000385,CUST0027,19837.64,credit,2024-10-09 10:49:00,Moore PLC,failed
+TXN000386,CUST0049,23317.86,debit,2024-06-06 08:23:00,Chapman PLC,pending
+TXN000387,CUST0064,23305.54,debit,2024-06-12 06:23:00,Roberts Group,failed
+TXN000388,CUST0053,2295.32,credit,2024-03-15 00:16:00,Martinez Group,pending
+TXN000389,CUST0075,28961.35,debit,2024-05-31 04:12:00,"Wallace, Browning and Barrett",failed
+TXN000390,CUST0030,18998.19,credit,2024-09-12 17:41:00,Kramer-Cobb,pending
+TXN000391,CUST0044,12873.76,debit,2024-11-24 23:31:00,"Randall, Weaver and Meyers",failed
+TXN000392,CUST0022,36641.28,debit,2024-03-27 04:46:00,"Gross, Shelton and Thompson",pending
+TXN000393,CUST0063,9210.55,credit,2024-09-25 01:53:00,Manning-Guzman,success
+TXN000394,CUST0086,2435.23,credit,2024-07-30 04:53:00,"Hobbs, Carpenter and Rodriguez",pending
+TXN000395,CUST0030,3407.72,credit,2024-01-05 06:32:00,Rose-Williams,failed
+TXN000396,CUST0048,3031.9,debit,2024-12-03 15:01:00,Jackson Inc,success
+TXN000397,CUST0069,27586.66,credit,2024-01-09 16:46:00,Romero-Flores,failed
+TXN000398,CUST0069,48874.19,credit,2024-09-14 22:43:00,Mosley-Butler,failed
+TXN000399,CUST0023,5359.75,credit,2024-09-25 04:15:00,"Turner, Christian and Hill",success
+TXN000400,CUST0080,26327.53,debit,2024-05-16 12:05:00,Garcia and Sons,failed
+TXN000401,CUST0052,22955.3,credit,2024-12-22 07:19:00,Baldwin LLC,pending
+TXN000402,CUST0011,32690.25,credit,2024-02-17 12:24:00,Gray PLC,failed
+TXN000403,CUST0071,23805.49,credit,2024-12-25 05:05:00,"Taylor, Robinson and West",failed
+TXN000404,CUST0056,32248.91,debit,2024-10-16 03:57:00,Tran-Murray,pending
+TXN000405,CUST0006,11496.03,debit,2024-05-18 01:59:00,Miller Ltd,success
+TXN000406,CUST0088,46279.98,credit,2024-04-01 10:01:00,Richardson-Castillo,success
+TXN000407,CUST0076,7218.14,debit,2024-02-09 09:10:00,Smith-Russell,pending
+TXN000408,CUST0031,28339.13,debit,2024-12-12 17:21:00,Gonzalez-Smith,failed
+TXN000409,CUST0097,36989.86,credit,2024-09-13 23:22:00,"Parsons, Johnson and Cruz",success
+TXN000410,CUST0013,21860.04,credit,2024-06-23 19:49:00,"Curry, Jones and Willis",pending
+TXN000411,CUST0077,19841.19,debit,2024-01-16 20:17:00,Phillips-Dixon,failed
+TXN000412,CUST0063,11414.64,debit,2024-08-09 05:43:00,Hall-Roberts,pending
+TXN000413,CUST0085,19009.83,debit,2024-05-06 22:04:00,Smith-Weaver,success
+TXN000414,CUST0035,7719.51,credit,2024-07-18 10:23:00,Ramirez LLC,success
+TXN000415,CUST0012,269.71,debit,2024-08-15 11:48:00,Mitchell Inc,failed
+TXN000416,CUST0014,6634.03,credit,2024-08-08 14:35:00,Miller-Chen,pending
+TXN000417,CUST0066,20408.13,credit,2024-02-15 11:35:00,Austin Group,success
+TXN000418,CUST0077,29906.21,debit,2024-07-16 00:18:00,Rodriguez Ltd,failed
+TXN000419,CUST0050,38960.66,credit,2024-10-19 16:10:00,Collins Group,pending
+TXN000420,CUST0049,8483.39,debit,2024-06-03 08:31:00,"Smith, Perez and Arroyo",success
+TXN000421,CUST0009,8368.7,debit,2024-08-03 09:30:00,Pierce PLC,success
+TXN000422,CUST0047,12592.47,credit,2024-11-16 15:38:00,Jackson-Thompson,pending
+TXN000423,CUST0026,22898.5,credit,2024-06-04 00:25:00,Taylor Inc,failed
+TXN000424,CUST0080,19000.7,debit,2024-08-13 10:27:00,"Dunn, Pearson and Ellis",pending
+TXN000425,CUST0077,6814.86,debit,2024-11-04 22:12:00,Schroeder Group,failed
+TXN000426,CUST0041,8890.09,debit,2024-06-12 09:47:00,"Hines, Soto and Dean",pending
+TXN000427,CUST0082,24555.46,credit,2024-06-15 12:17:00,"Webster, Stuart and Flores",failed
+TXN000428,CUST0047,5703.25,credit,2024-10-30 17:11:00,Rose-Kramer,pending
+TXN000429,CUST0099,27509.46,debit,2024-12-28 06:28:00,"Barrett, Collins and Miller",failed
+TXN000430,CUST0089,3467.24,debit,2024-12-10 15:08:00,Mcintosh PLC,pending
+TXN000431,CUST0039,12108.64,credit,2024-08-04 12:04:00,"Ayers, Macias and Rivas",failed
+TXN000432,CUST0077,23966.94,debit,2024-09-30 16:59:00,"Collins, Phillips and Cohen",pending
+TXN000433,CUST0054,27186.82,debit,2024-12-25 17:38:00,"Calderon, Thompson and Nguyen",pending
+TXN000434,CUST0011,5477.38,credit,2024-12-02 21:22:00,"Lin, Young and Horne",success
+TXN000435,CUST0083,30637.77,debit,2024-06-18 13:06:00,Stewart Group,success
+TXN000436,CUST0013,12944.33,credit,2024-08-16 11:25:00,Garcia-Holt,failed
+TXN000437,CUST0099,33980.98,credit,2024-06-25 00:30:00,Smith and Sons,success
+TXN000438,CUST0038,20804.61,credit,2024-02-29 23:09:00,Irwin-Campbell,failed
+TXN000439,CUST0040,17159.9,credit,2024-09-23 15:22:00,Johnson-Smith,failed
+TXN000440,CUST0013,21913.92,debit,2024-06-12 02:19:00,Graham-Simmons,success
+TXN000441,CUST0091,5763.11,debit,2024-11-27 03:43:00,Mccoy-Ellison,success
+TXN000442,CUST0095,12203.21,credit,2024-10-09 05:21:00,Ayala-Cooper,pending
+TXN000443,CUST0055,47923.55,credit,2024-07-26 20:11:00,Velazquez-Vincent,success
+TXN000444,CUST0082,32868.82,debit,2024-01-15 23:39:00,Simmons PLC,success
+TXN000445,CUST0058,29614.24,debit,2024-01-03 22:13:00,"Carrillo, Smith and King",success
+TXN000446,CUST0036,37618.75,credit,2024-10-22 03:51:00,Turner-Small,pending
+TXN000447,CUST0024,18295.99,credit,2024-08-22 03:16:00,"Hutchinson, Wilson and Smith",pending
+TXN000448,CUST0063,26390.47,debit,2024-11-01 12:39:00,"Castaneda, Schultz and Stewart",failed
+TXN000449,CUST0076,5720.46,debit,2024-08-22 19:11:00,Price-Reed,pending
+TXN000450,CUST0091,40032.66,credit,2024-12-10 04:20:00,Page-Lewis,success
+TXN000451,CUST0031,15275.95,credit,2024-07-10 22:09:00,Terrell-Fisher,pending
+TXN000452,CUST0050,20917.77,credit,2024-10-21 12:27:00,"Martin, Ellis and Wu",success
+TXN000453,CUST0063,31778.73,credit,2024-10-11 05:31:00,Mason Group,failed
+TXN000454,CUST0018,9363.06,debit,2024-11-13 01:55:00,"Cox, Banks and Lawson",failed
+TXN000455,CUST0002,24235.6,credit,2024-07-15 17:32:00,Schroeder Ltd,pending
+TXN000456,CUST0064,20462.63,debit,2024-07-31 22:53:00,Wilson and Sons,failed
+TXN000457,CUST0063,8371.0,credit,2024-04-22 09:02:00,Allen-Robinson,failed
+TXN000458,CUST0029,26885.05,credit,2024-08-22 18:47:00,"Fuentes, Moore and Jones",failed
+TXN000459,CUST0071,25545.19,credit,2024-05-17 17:52:00,West Inc,failed
+TXN000460,CUST0070,41132.32,credit,2024-08-13 17:13:00,Shields-Alexander,failed
+TXN000461,CUST0014,36802.07,credit,2024-06-01 01:28:00,Aguilar Group,failed
+TXN000462,CUST0045,43111.36,credit,2024-08-12 03:49:00,"Lewis, Leonard and Thompson",success
+TXN000463,CUST0027,40537.03,debit,2024-12-29 19:40:00,Robinson-Harris,failed
+TXN000464,CUST0022,30811.4,credit,2024-04-15 01:36:00,"Watson, Weber and Richards",failed
+TXN000465,CUST0069,14061.44,credit,2024-06-14 22:18:00,Harris-Thomas,failed
+TXN000466,CUST0074,13374.48,credit,2024-03-10 13:58:00,Thomas Inc,success
+TXN000467,CUST0036,43353.71,credit,2024-12-25 04:15:00,"Vang, Garcia and Crawford",success
+TXN000468,CUST0092,16111.61,credit,2024-12-12 12:31:00,"Brown, Farmer and Valentine",success
+TXN000469,CUST0074,31623.78,debit,2024-07-11 14:04:00,Ruiz-Elliott,pending
+TXN000470,CUST0099,4663.81,debit,2024-12-21 11:29:00,"Mcmillan, Smith and Herring",failed
+TXN000471,CUST0042,29101.96,credit,2024-08-22 20:42:00,Williams and Sons,pending
+TXN000472,CUST0046,42506.81,debit,2024-04-21 13:52:00,"Cardenas, Cole and Goodman",success
+TXN000473,CUST0064,13434.16,debit,2024-06-21 17:36:00,"Houston, Bush and Howell",success
+TXN000474,CUST0073,42622.6,debit,2024-12-15 01:02:00,Murphy-Robertson,success
+TXN000475,CUST0081,39196.65,debit,2024-01-09 03:59:00,"Guzman, Cole and Harrell",success
+TXN000476,CUST0057,22831.34,debit,2024-04-13 22:58:00,Butler and Sons,success
+TXN000477,CUST0084,15100.26,debit,2024-02-17 20:23:00,Reynolds-Willis,failed
+TXN000478,CUST0011,18598.47,credit,2024-01-27 12:40:00,"Robinson, Baird and Solis",failed
+TXN000479,CUST0093,34975.07,credit,2024-08-07 20:05:00,White-Guerra,pending
+TXN000480,CUST0013,64.3,debit,2024-02-09 04:37:00,Webster Group,success
+TXN000481,CUST0067,34002.34,credit,2024-01-05 22:21:00,"Williams, Bell and Nunez",success
+TXN000482,CUST0055,34704.61,debit,2024-02-06 07:24:00,Juarez Group,success
+TXN000483,CUST0094,40299.78,credit,2024-06-09 11:56:00,"Mcpherson, Peters and Reed",failed
+TXN000484,CUST0018,19142.23,credit,2024-11-24 21:09:00,"Franco, Barnes and Anderson",success
+TXN000485,CUST0068,28168.93,credit,2024-08-13 11:46:00,"Bird, Rodriguez and Allen",success
+TXN000486,CUST0081,37415.96,debit,2024-11-11 21:28:00,Smith-Nguyen,success
+TXN000487,CUST0012,44830.68,credit,2024-03-04 18:46:00,Morgan-Wright,failed
+TXN000488,CUST0045,48162.8,debit,2024-03-12 07:17:00,"Patrick, Garcia and Fields",pending
+TXN000489,CUST0011,12415.87,debit,2024-12-19 00:54:00,"Davis, Moore and Rogers",pending
+TXN000490,CUST0039,10280.23,credit,2024-07-19 09:41:00,"Moses, Cochran and Vargas",success
+TXN000491,CUST0031,24749.44,credit,2024-05-03 15:40:00,"Horton, Webb and Moore",pending
+TXN000492,CUST0010,26419.04,credit,2024-07-03 10:08:00,Fernandez-Davis,failed
+TXN000493,CUST0073,21048.97,credit,2024-08-29 02:01:00,"Williams, Bell and Martin",pending
+TXN000494,CUST0009,699.53,credit,2024-01-21 01:50:00,Townsend-Castro,failed
+TXN000495,CUST0065,14331.53,debit,2024-08-04 22:25:00,"Hudson, Garcia and Castillo",success
+TXN000496,CUST0082,26832.88,credit,2024-05-22 02:19:00,Martin-Brown,success
+TXN000497,CUST0066,46047.03,credit,2024-10-01 10:25:00,"Thompson, Benitez and Howard",pending
+TXN000498,CUST0082,38163.57,credit,2024-06-07 22:27:00,Cunningham-Barnes,pending
+TXN000499,CUST0031,2904.72,credit,2024-08-10 03:29:00,"Williams, Edwards and Brown",pending
+TXN000500,CUST0078,2760.88,credit,2024-03-02 00:45:00,Powers Group,success
+TXN000501,CUST0090,577.42,debit,2024-06-26 16:33:00,Tran-Whitney,pending
+TXN000502,CUST0034,8356.48,credit,2024-05-17 23:56:00,"Sampson, Kidd and Bates",success
+TXN000503,CUST0099,44995.87,debit,2024-08-07 08:33:00,"Frazier, Black and Hunt",success
+TXN000504,CUST0034,35619.04,credit,2024-09-11 14:32:00,Robinson-Clark,failed
+TXN000505,CUST0008,24985.5,credit,2024-07-07 05:16:00,Medina-Chase,success
+TXN000506,CUST0074,33709.28,credit,2024-04-26 23:32:00,Jones-Barron,success
+TXN000507,CUST0006,42935.86,credit,2024-05-05 01:30:00,"Peterson, Miller and Young",failed
+TXN000508,CUST0050,46012.12,credit,2024-01-19 17:51:00,"Garza, Wallace and Lowery",pending
+TXN000509,CUST0095,32788.61,credit,2024-06-13 07:26:00,"Stanton, Meyers and Watson",pending
+TXN000510,CUST0041,13570.19,credit,2024-10-19 11:07:00,"Harding, Mcdonald and Costa",pending
+TXN000511,CUST0087,45098.03,credit,2024-04-24 16:02:00,Jones-Baker,failed
+TXN000512,CUST0009,43850.79,debit,2024-06-08 10:05:00,"Peterson, Short and Reynolds",pending
+TXN000513,CUST0059,408.38,credit,2024-05-29 18:50:00,"Keller, Zimmerman and Richards",failed
+TXN000514,CUST0095,31139.65,debit,2024-07-07 18:31:00,Forbes-Moss,success
+TXN000515,CUST0094,45023.16,credit,2024-03-18 00:59:00,Lopez-Murillo,failed
+TXN000516,CUST0004,11657.56,debit,2024-11-21 22:56:00,Massey Group,success
+TXN000517,CUST0043,83.09,debit,2024-06-06 03:13:00,Williams PLC,pending
+TXN000518,CUST0031,20996.59,credit,2024-03-13 22:17:00,Nunez-Martin,success
+TXN000519,CUST0006,46064.51,debit,2024-12-24 11:29:00,Garcia-Thompson,pending
+TXN000520,CUST0011,29042.72,credit,2024-11-22 12:04:00,"Allen, Bailey and Jacobson",pending
+TXN000521,CUST0073,3123.52,credit,2024-05-01 09:16:00,"Giles, Walker and Miller",failed
+TXN000522,CUST0051,35039.27,debit,2024-06-11 14:17:00,Hubbard-Lambert,success
+TXN000523,CUST0010,47178.3,credit,2024-10-26 03:09:00,"Mcmillan, Lee and Price",success
+TXN000524,CUST0022,22483.84,debit,2024-07-27 03:34:00,"Roman, Martinez and Glover",failed
+TXN000525,CUST0099,10389.73,debit,2024-08-25 08:54:00,Kelly-Turner,success
+TXN000526,CUST0012,7889.19,debit,2024-12-26 22:38:00,Perkins LLC,success
+TXN000527,CUST0028,41797.88,debit,2024-03-16 02:45:00,"Gonzalez, Hall and Ray",success
+TXN000528,CUST0046,19818.26,credit,2024-12-12 09:16:00,Martinez-Murray,success
+TXN000529,CUST0004,47605.31,debit,2024-10-11 23:35:00,Fletcher PLC,success
+TXN000530,CUST0013,23107.54,credit,2024-03-03 00:03:00,"Matthews, Walls and West",success
+TXN000531,CUST0017,9914.67,debit,2024-07-09 21:40:00,"Russell, Jones and Woodard",pending
+TXN000532,CUST0011,29120.37,debit,2024-02-08 00:04:00,"Warner, Taylor and Hopkins",success
+TXN000533,CUST0083,22177.13,credit,2024-02-17 10:07:00,"Myers, Beck and Bolton",success
+TXN000534,CUST0060,2541.38,debit,2024-07-21 15:01:00,Jackson LLC,failed
+TXN000535,CUST0088,21338.93,debit,2024-04-19 05:17:00,"Pierce, Smith and Cruz",failed
+TXN000536,CUST0058,44172.36,credit,2024-11-10 19:39:00,Rhodes Group,success
+TXN000537,CUST0083,14762.31,debit,2024-10-08 15:03:00,Hansen Group,success
+TXN000538,CUST0036,19156.93,debit,2024-04-12 20:56:00,"Chen, Cervantes and Davis",pending
+TXN000539,CUST0032,31541.41,credit,2024-07-14 22:22:00,Snow-Ruiz,failed
+TXN000540,CUST0070,39073.94,debit,2024-10-16 16:20:00,"Howe, Smith and Roberts",failed
+TXN000541,CUST0035,8999.0,debit,2024-11-01 07:01:00,"Coleman, Bates and Andrews",failed
+TXN000542,CUST0008,40434.61,debit,2024-09-28 11:49:00,Levine-Schultz,pending
+TXN000543,CUST0030,48699.25,credit,2024-05-06 21:15:00,"Jacobs, Patel and Garcia",failed
+TXN000544,CUST0069,40816.1,credit,2024-04-22 18:54:00,Skinner-Marshall,failed
+TXN000545,CUST0046,46760.95,credit,2024-03-31 07:37:00,Mcknight-Graham,failed
+TXN000546,CUST0095,34884.35,credit,2024-12-26 22:22:00,Williams Inc,pending
+TXN000547,CUST0073,7113.69,credit,2024-09-09 17:19:00,Turner Group,success
+TXN000548,CUST0063,1907.81,credit,2024-04-29 19:14:00,Williams Inc,success
+TXN000549,CUST0068,23904.67,debit,2024-11-10 06:51:00,Reed-Brown,success
+TXN000550,CUST0044,35849.71,debit,2024-01-31 00:09:00,Bullock-Taylor,pending
+TXN000551,CUST0091,45862.04,credit,2024-09-26 11:04:00,Smith-Martin,failed
+TXN000552,CUST0091,47096.74,debit,2024-10-27 03:21:00,Brown Group,failed
+TXN000553,CUST0042,6831.22,credit,2024-08-11 20:31:00,Baird-Wood,pending
+TXN000554,CUST0041,8718.39,debit,2024-04-24 21:37:00,Elliott Group,success
+TXN000555,CUST0049,15348.09,debit,2024-03-06 05:46:00,Brooks-Hunt,success
+TXN000556,CUST0090,47435.42,debit,2024-10-17 01:11:00,Smith-Wade,pending
+TXN000557,CUST0041,46052.7,credit,2024-11-23 18:06:00,Padilla-Spencer,failed
+TXN000558,CUST0019,16565.11,credit,2024-05-01 11:20:00,"Mueller, Robles and Camacho",success
+TXN000559,CUST0082,44267.16,credit,2024-12-28 21:40:00,Waters LLC,pending
+TXN000560,CUST0043,22337.03,debit,2024-04-17 07:44:00,Lee-Jackson,success
+TXN000561,CUST0045,12840.33,credit,2024-01-01 01:24:00,Rose Inc,failed
+TXN000562,CUST0094,20988.46,credit,2024-07-30 15:56:00,Jones PLC,failed
+TXN000563,CUST0045,27305.74,credit,2024-09-02 18:41:00,Hill Inc,pending
+TXN000564,CUST0029,8141.2,credit,2024-01-18 09:01:00,Stewart and Sons,failed
+TXN000565,CUST0034,47583.59,credit,2024-06-24 05:56:00,Butler-Ramirez,failed
+TXN000566,CUST0021,36601.93,credit,2024-06-22 19:39:00,"Norton, Anderson and Long",failed
+TXN000567,CUST0091,1559.35,credit,2024-11-06 13:10:00,Martin PLC,success
+TXN000568,CUST0013,16561.42,credit,2024-07-28 22:35:00,Craig and Sons,pending
+TXN000569,CUST0094,27010.87,debit,2024-06-01 07:06:00,"Manning, Jones and Santos",success
+TXN000570,CUST0051,28592.77,debit,2024-03-19 01:23:00,"Anderson, Arnold and Morris",success
+TXN000571,CUST0055,4390.54,debit,2024-04-12 03:01:00,"White, Carlson and Cook",success
+TXN000572,CUST0022,31913.15,credit,2024-08-30 03:19:00,Robinson Group,failed
+TXN000573,CUST0061,24459.95,debit,2024-02-16 20:34:00,"Johnson, Harrison and Watts",failed
+TXN000574,CUST0024,18557.32,debit,2024-07-08 05:28:00,Pierce-Nguyen,success
+TXN000575,CUST0034,21992.62,debit,2024-04-25 08:36:00,Bright Ltd,success
+TXN000576,CUST0020,37614.23,credit,2024-02-13 21:22:00,Cain LLC,pending
+TXN000577,CUST0053,48535.57,credit,2024-10-10 01:53:00,"Bautista, Walker and Smith",failed
+TXN000578,CUST0067,20937.42,debit,2024-10-20 07:30:00,"Campbell, Short and Williams",failed
+TXN000579,CUST0011,19746.27,credit,2024-09-14 18:57:00,Anderson-Kelly,pending
+TXN000580,CUST0074,33879.97,credit,2024-03-02 14:11:00,Davis Ltd,success
+TXN000581,CUST0028,40424.95,credit,2024-01-22 13:05:00,Morrison Ltd,pending
+TXN000582,CUST0056,10103.94,credit,2024-10-31 08:20:00,Costa PLC,pending
+TXN000583,CUST0009,4360.5,debit,2024-10-09 10:54:00,Berry-Romero,failed
+TXN000584,CUST0067,22913.28,credit,2024-12-24 19:37:00,Cox LLC,pending
+TXN000585,CUST0054,5634.82,credit,2024-03-16 18:37:00,White-Cooper,pending
+TXN000586,CUST0098,48241.93,credit,2024-02-24 18:49:00,"Rose, Pearson and Fowler",success
+TXN000587,CUST0037,43375.09,debit,2024-07-29 08:24:00,Martin LLC,pending
+TXN000588,CUST0063,28605.44,debit,2024-01-20 05:17:00,Mendoza-Ray,failed
+TXN000589,CUST0019,30916.04,debit,2024-01-20 12:56:00,"Morales, Long and Rice",failed
+TXN000590,CUST0089,11886.59,debit,2024-05-17 11:01:00,Murphy-Salazar,failed
+TXN000591,CUST0039,15554.36,debit,2024-12-22 21:06:00,Moon Ltd,success
+TXN000592,CUST0018,15031.02,debit,2024-06-13 08:46:00,Coleman and Sons,failed
+TXN000593,CUST0078,32281.29,credit,2024-08-14 06:58:00,"Mitchell, Bradford and Hanson",failed
+TXN000594,CUST0095,24228.17,debit,2024-01-29 16:50:00,"Lee, Bailey and Boyd",success
+TXN000595,CUST0009,15563.04,debit,2024-03-10 16:56:00,Harper Ltd,pending
+TXN000596,CUST0004,8695.13,credit,2024-01-30 07:02:00,"Hill, Chen and Campbell",failed
+TXN000597,CUST0007,45902.37,credit,2024-05-20 11:52:00,Burke Ltd,failed
+TXN000598,CUST0065,19853.14,credit,2024-12-14 00:15:00,"Martinez, Hebert and Green",failed
+TXN000599,CUST0063,29706.24,credit,2024-08-30 18:35:00,"Lyons, Jordan and Ward",failed
+TXN000600,CUST0045,8184.05,debit,2024-12-18 02:18:00,"Stephens, Ramos and Jones",success
+TXN000601,CUST0050,2492.06,credit,2024-04-23 20:14:00,"Lee, Neal and Lewis",pending
+TXN000602,CUST0027,13461.49,debit,2024-09-19 00:55:00,"Dean, Goodwin and Scott",pending
+TXN000603,CUST0002,23710.12,credit,2024-11-27 05:38:00,"Perkins, Schneider and Bush",success
+TXN000604,CUST0029,12627.0,debit,2024-12-30 22:41:00,Stevenson-Smith,failed
+TXN000605,CUST0055,44775.19,debit,2024-08-23 08:13:00,Hart Group,failed
+TXN000606,CUST0039,33863.04,debit,2024-10-26 03:00:00,King Ltd,pending
+TXN000607,CUST0085,48324.61,debit,2024-10-14 20:38:00,"Moore, Alvarez and Conway",pending
+TXN000608,CUST0037,14930.81,credit,2024-09-03 02:21:00,Smith LLC,failed
+TXN000609,CUST0082,16263.6,debit,2024-05-13 20:45:00,Avery PLC,pending
+TXN000610,CUST0039,9426.12,credit,2024-01-30 19:25:00,Vasquez-Thompson,pending
+TXN000611,CUST0041,34040.98,credit,2024-12-01 15:18:00,Martinez-Hunter,failed
+TXN000612,CUST0054,20235.9,credit,2024-10-25 22:36:00,"Sampson, Santana and Donovan",success
+TXN000613,CUST0044,36330.23,credit,2024-12-17 17:40:00,Bell LLC,failed
+TXN000614,CUST0086,17931.27,debit,2024-03-28 21:56:00,"Nichols, Johnson and Shepard",pending
+TXN000615,CUST0024,14696.26,debit,2024-03-06 23:16:00,Tucker-Pope,pending
+TXN000616,CUST0072,38148.28,credit,2024-12-14 10:41:00,"Werner, Butler and Burnett",success
+TXN000617,CUST0029,17770.62,debit,2024-08-03 10:23:00,"Lynch, Frost and Reeves",failed
+TXN000618,CUST0075,14709.62,credit,2024-08-28 01:55:00,"Walters, Gibbs and Collins",pending
+TXN000619,CUST0075,29019.85,credit,2024-08-29 06:32:00,Knight Group,success
+TXN000620,CUST0088,19089.64,debit,2024-07-30 01:55:00,"Walton, Valencia and Pacheco",success
+TXN000621,CUST0018,49617.47,debit,2024-07-28 18:57:00,Johnson and Sons,failed
+TXN000622,CUST0019,15826.01,credit,2024-02-11 15:21:00,Patrick-Moore,pending
+TXN000623,CUST0023,15677.57,credit,2024-01-03 14:17:00,"Elliott, Huang and Nguyen",success
+TXN000624,CUST0098,38679.38,credit,2024-09-07 02:08:00,Butler-Torres,pending
+TXN000625,CUST0056,31678.04,debit,2024-08-07 15:24:00,"Barrett, Davis and Morgan",success
+TXN000626,CUST0005,26693.79,debit,2024-01-08 10:48:00,Mccann PLC,pending
+TXN000627,CUST0025,905.63,credit,2024-11-16 23:15:00,Bell and Sons,success
+TXN000628,CUST0089,43850.49,debit,2024-03-07 03:24:00,Wilson Inc,pending
+TXN000629,CUST0076,15312.69,credit,2024-01-24 09:18:00,Jackson LLC,failed
+TXN000630,CUST0094,26019.22,debit,2024-08-10 21:08:00,"Taylor, Moore and Davis",failed
+TXN000631,CUST0063,17968.95,credit,2024-03-25 12:01:00,Wilson and Sons,success
+TXN000632,CUST0029,36361.17,credit,2024-04-18 23:01:00,Brown-Smith,pending
+TXN000633,CUST0065,8457.55,debit,2024-12-30 20:50:00,Becker and Sons,success
+TXN000634,CUST0049,43828.44,debit,2024-09-30 19:03:00,Freeman LLC,pending
+TXN000635,CUST0007,33101.88,credit,2024-01-25 22:07:00,"Palmer, Mitchell and Clark",failed
+TXN000636,CUST0057,19018.89,debit,2024-08-30 22:09:00,Martin-Acosta,success
+TXN000637,CUST0089,34290.14,credit,2024-06-03 13:42:00,Anderson-Jones,success
+TXN000638,CUST0085,26020.26,credit,2024-08-02 03:32:00,Scott-Mason,pending
+TXN000639,CUST0080,5895.55,credit,2024-02-24 15:12:00,Baker-Brooks,pending
+TXN000640,CUST0026,38900.17,credit,2024-07-02 22:26:00,"Mccormick, Cole and Rogers",failed
+TXN000641,CUST0021,1979.89,debit,2024-04-16 22:59:00,"Miller, Hutchinson and Terry",failed
+TXN000642,CUST0043,11732.92,credit,2024-12-09 02:58:00,Ayala Group,success
+TXN000643,CUST0074,33454.41,credit,2024-02-16 16:04:00,Knight Ltd,pending
+TXN000644,CUST0093,5073.51,debit,2024-11-25 07:29:00,Rodgers-Medina,failed
+TXN000645,CUST0034,23219.23,credit,2024-03-30 01:54:00,Edwards PLC,failed
+TXN000646,CUST0047,40081.79,debit,2024-08-06 23:07:00,"Thompson, Short and Silva",success
+TXN000647,CUST0098,44515.7,credit,2024-03-11 21:41:00,"Rodriguez, Benitez and Myers",success
+TXN000648,CUST0043,17882.79,debit,2024-11-14 08:56:00,"Hill, Jones and Parker",pending
+TXN000649,CUST0012,18637.38,debit,2024-04-03 03:25:00,Hernandez-Schroeder,failed
+TXN000650,CUST0059,13598.94,debit,2024-12-19 15:51:00,"Lester, Sweeney and Taylor",failed
+TXN000651,CUST0084,44307.33,credit,2024-02-27 04:44:00,"Cabrera, Rivera and Garcia",pending
+TXN000652,CUST0008,49078.64,credit,2024-02-23 13:58:00,"Brown, Marshall and Mason",pending
+TXN000653,CUST0062,40115.22,debit,2024-04-02 19:24:00,Cruz-Brown,failed
+TXN000654,CUST0079,1450.52,credit,2024-09-04 15:07:00,Allen LLC,failed
+TXN000655,CUST0057,2308.16,debit,2024-12-01 10:00:00,"Young, Ferrell and Anderson",pending
+TXN000656,CUST0087,26245.65,credit,2024-12-08 10:33:00,"Murphy, Wilson and Richardson",pending
+TXN000657,CUST0089,35032.0,credit,2024-08-09 21:46:00,Jones-Davis,success
+TXN000658,CUST0062,17294.02,debit,2024-03-17 17:57:00,"Hughes, Robles and Walls",pending
+TXN000659,CUST0007,592.13,credit,2024-09-15 15:54:00,Wood Inc,failed
+TXN000660,CUST0022,3752.51,debit,2024-06-13 07:21:00,"Smith, Wilson and Hunt",failed
+TXN000661,CUST0007,25351.4,debit,2024-07-25 07:05:00,Glover Inc,failed
+TXN000662,CUST0057,40065.05,debit,2024-02-15 15:28:00,Schroeder Ltd,failed
+TXN000663,CUST0016,49033.73,credit,2024-02-22 12:26:00,Hale Group,success
+TXN000664,CUST0072,27459.45,credit,2024-11-05 19:40:00,Bullock Group,failed
+TXN000665,CUST0066,28121.01,debit,2024-06-23 11:52:00,Dickerson-Reeves,success
+TXN000666,CUST0029,42217.43,debit,2024-10-13 19:38:00,Harris-Phelps,failed
+TXN000667,CUST0092,32861.79,debit,2024-02-28 03:48:00,Gutierrez-Jenkins,pending
+TXN000668,CUST0029,119.83,debit,2024-11-20 09:35:00,Jensen and Sons,pending
+TXN000669,CUST0048,35107.78,credit,2024-03-25 15:08:00,Bradley-Wells,pending
+TXN000670,CUST0096,36080.74,credit,2024-05-10 19:12:00,"Woods, Wheeler and Pierce",success
+TXN000671,CUST0016,46511.51,debit,2024-04-20 14:52:00,Knight LLC,success
+TXN000672,CUST0092,16903.3,debit,2024-01-24 20:53:00,"Stewart, Wheeler and Martinez",pending
+TXN000673,CUST0076,6169.73,debit,2024-08-22 21:37:00,Lyons LLC,pending
+TXN000674,CUST0018,48193.1,credit,2024-09-28 23:03:00,Rowland-Lewis,pending
+TXN000675,CUST0056,41942.42,debit,2024-09-17 05:44:00,Olson-Diaz,pending
+TXN000676,CUST0023,36527.43,credit,2024-02-23 12:42:00,Weaver LLC,pending
+TXN000677,CUST0078,44135.97,debit,2024-08-02 19:58:00,"Terry, Lee and Horn",pending
+TXN000678,CUST0098,12419.46,debit,2024-06-24 09:28:00,Krause Group,success
+TXN000679,CUST0018,20643.15,debit,2024-12-25 17:55:00,Richardson-Knight,failed
+TXN000680,CUST0092,36843.56,credit,2024-04-12 06:39:00,Rodriguez Ltd,pending
+TXN000681,CUST0038,34333.7,credit,2024-12-29 20:11:00,"Young, Rodriguez and Harris",pending
+TXN000682,CUST0070,34718.66,debit,2024-12-29 03:48:00,Stewart PLC,failed
+TXN000683,CUST0072,24023.69,debit,2024-12-11 23:57:00,"Thompson, Mitchell and Coleman",pending
+TXN000684,CUST0037,43875.09,debit,2024-01-07 16:06:00,Moody PLC,success
+TXN000685,CUST0049,7274.88,credit,2024-04-12 08:48:00,Garcia Ltd,success
+TXN000686,CUST0037,34172.68,credit,2024-02-01 22:50:00,Collier Ltd,failed
+TXN000687,CUST0027,37682.16,credit,2024-07-02 14:06:00,"Curry, Cabrera and Gregory",pending
+TXN000688,CUST0087,36977.23,credit,2024-11-27 17:24:00,Baker Inc,success
+TXN000689,CUST0066,39217.52,debit,2024-12-20 21:03:00,Chen LLC,failed
+TXN000690,CUST0050,20834.15,debit,2024-10-09 01:00:00,"Freeman, Coleman and Martinez",pending
+TXN000691,CUST0033,10162.33,debit,2024-04-25 20:45:00,"Daniels, Powers and Gonzalez",pending
+TXN000692,CUST0083,18393.38,credit,2024-04-09 09:28:00,Conway-Craig,success
+TXN000693,CUST0088,3732.71,credit,2024-09-20 03:24:00,Phillips-Everett,success
+TXN000694,CUST0055,13962.82,debit,2024-03-07 05:37:00,Mason-Williamson,failed
+TXN000695,CUST0001,16534.83,credit,2024-01-21 04:59:00,Rodriguez-Murphy,failed
+TXN000696,CUST0077,2552.26,debit,2024-09-08 18:35:00,"Miller, Johnson and Fowler",failed
+TXN000697,CUST0010,39203.73,debit,2024-09-26 07:11:00,Nguyen and Sons,pending
+TXN000698,CUST0009,39315.05,credit,2024-07-31 17:34:00,"Yu, Singleton and Pearson",failed
+TXN000699,CUST0012,17476.65,credit,2024-12-05 10:21:00,Navarro LLC,failed
+TXN000700,CUST0038,10930.08,debit,2024-10-14 20:00:00,"Gonzalez, Clark and Silva",success
+TXN000701,CUST0086,17306.9,credit,2024-11-24 19:58:00,Cabrera-Mills,pending
+TXN000702,CUST0032,47945.25,debit,2024-07-14 03:24:00,"Buchanan, Alexander and Martinez",failed
+TXN000703,CUST0070,36201.54,credit,2024-09-21 11:32:00,"Ramirez, Ramirez and Moore",pending
+TXN000704,CUST0058,24345.37,debit,2024-11-29 06:20:00,Rodriguez PLC,pending
+TXN000705,CUST0011,47411.11,credit,2024-10-02 17:00:00,Lee-Hernandez,pending
+TXN000706,CUST0009,10546.97,credit,2024-12-16 13:53:00,"Wright, Bennett and Stanley",success
+TXN000707,CUST0027,26892.33,debit,2024-11-27 02:47:00,Soto-Bonilla,pending
+TXN000708,CUST0020,1197.41,debit,2024-01-20 02:04:00,King and Sons,success
+TXN000709,CUST0023,39712.8,credit,2024-10-21 07:58:00,Reed LLC,failed
+TXN000710,CUST0053,19407.75,debit,2024-08-09 10:01:00,"Saunders, Howell and Rhodes",failed
+TXN000711,CUST0087,5924.11,credit,2024-11-24 23:39:00,Davidson-Parker,success
+TXN000712,CUST0097,37300.09,credit,2024-12-24 02:22:00,Larson-Valencia,pending
+TXN000713,CUST0014,14498.93,debit,2024-11-06 02:18:00,"Rodriguez, Zavala and Bolton",failed
+TXN000714,CUST0049,19761.71,credit,2024-08-30 05:34:00,Preston PLC,success
+TXN000715,CUST0018,37340.23,debit,2024-11-20 04:19:00,Williams-Logan,pending
+TXN000716,CUST0094,32400.55,credit,2024-10-10 17:09:00,Smith LLC,success
+TXN000717,CUST0006,261.44,debit,2024-10-02 17:05:00,"Taylor, Martinez and Hurley",failed
+TXN000718,CUST0027,37417.35,debit,2024-04-18 13:57:00,Nelson Inc,pending
+TXN000719,CUST0066,7131.33,credit,2024-04-23 19:53:00,Stewart-Hayes,failed
+TXN000720,CUST0025,5739.98,credit,2024-10-08 14:41:00,Sullivan Inc,pending
+TXN000721,CUST0010,14539.73,credit,2024-05-08 03:12:00,"Patterson, Brown and Williams",pending
+TXN000722,CUST0075,24364.65,debit,2024-07-01 04:42:00,Figueroa and Sons,pending
+TXN000723,CUST0031,5011.25,credit,2024-04-09 10:31:00,"Scott, Lowe and Mendez",failed
+TXN000724,CUST0043,30820.96,debit,2024-12-21 18:09:00,Trevino Inc,pending
+TXN000725,CUST0073,18231.03,debit,2024-08-07 05:00:00,Reyes LLC,failed
+TXN000726,CUST0032,39285.15,debit,2024-05-21 11:08:00,"Parker, Salinas and Cummings",pending
+TXN000727,CUST0094,16584.83,debit,2024-08-24 14:22:00,Davis Inc,failed
+TXN000728,CUST0063,27588.07,credit,2024-11-26 19:05:00,Howard LLC,failed
+TXN000729,CUST0018,44565.94,credit,2024-05-14 23:56:00,"Mcpherson, Espinoza and Brady",pending
+TXN000730,CUST0010,36373.99,credit,2024-09-16 20:01:00,Young PLC,pending
+TXN000731,CUST0075,20262.67,credit,2024-01-19 17:16:00,Franklin Group,pending
+TXN000732,CUST0070,23610.48,credit,2024-07-06 12:14:00,"Williams, Bailey and Klein",pending
+TXN000733,CUST0094,42859.64,credit,2024-08-25 16:32:00,"Sims, Parker and Daniels",success
+TXN000734,CUST0051,18199.64,credit,2024-12-05 07:54:00,"Maddox, Townsend and Allen",pending
+TXN000735,CUST0088,8300.52,credit,2024-08-16 05:11:00,"Becker, Simmons and Hernandez",pending
+TXN000736,CUST0073,32974.07,credit,2024-09-04 11:02:00,Simpson-Garcia,success
+TXN000737,CUST0098,24387.23,credit,2024-05-15 11:14:00,"Lynch, Sharp and Brooks",success
+TXN000738,CUST0086,10346.64,debit,2024-07-17 15:58:00,Miller and Sons,failed
+TXN000739,CUST0006,2004.84,debit,2024-02-22 22:33:00,Dillon-Johnson,pending
+TXN000740,CUST0036,41745.26,debit,2024-10-23 17:36:00,"Smith, Summers and Castillo",success
+TXN000741,CUST0049,32687.23,debit,2024-10-27 20:57:00,Jones PLC,success
+TXN000742,CUST0067,12586.8,credit,2024-09-21 12:22:00,"Travis, May and Roberson",failed
+TXN000743,CUST0063,39634.95,credit,2024-09-13 04:28:00,Collins Group,success
+TXN000744,CUST0030,3863.64,debit,2024-04-18 04:11:00,Davis PLC,success
+TXN000745,CUST0047,30104.99,credit,2024-12-04 07:26:00,Saunders Ltd,failed
+TXN000746,CUST0093,5675.8,debit,2024-09-02 06:37:00,Dominguez-Williams,success
+TXN000747,CUST0083,41669.92,credit,2024-05-04 01:08:00,Matthews-Blake,pending
+TXN000748,CUST0076,8064.85,credit,2024-10-20 04:03:00,"Mitchell, Lopez and Snyder",success
+TXN000749,CUST0034,46123.12,debit,2024-11-02 18:40:00,"Webb, Chavez and Davis",success
+TXN000750,CUST0093,36401.44,debit,2024-02-13 06:28:00,Hess LLC,pending
+TXN000751,CUST0061,43366.45,credit,2024-04-22 13:38:00,"Patrick, Bender and Hester",success
+TXN000752,CUST0075,41024.45,credit,2024-11-15 21:32:00,Christian-Brown,failed
+TXN000753,CUST0022,36212.1,debit,2024-08-20 19:37:00,"Figueroa, Parsons and Turner",success
+TXN000754,CUST0030,18916.79,credit,2024-02-25 00:12:00,Little PLC,pending
+TXN000755,CUST0065,34221.55,credit,2024-11-06 03:11:00,"Gray, Williams and Morris",failed
+TXN000756,CUST0079,29994.69,credit,2024-02-17 15:42:00,"Nguyen, Tate and Morris",success
+TXN000757,CUST0078,26968.91,credit,2024-12-13 20:27:00,"Martin, Crawford and Nichols",pending
+TXN000758,CUST0054,18525.17,credit,2024-12-23 16:27:00,Ward LLC,success
+TXN000759,CUST0062,39479.88,debit,2024-06-28 18:51:00,Henry-Gutierrez,pending
+TXN000760,CUST0098,41861.15,credit,2024-08-05 04:16:00,Cochran-Mills,failed
+TXN000761,CUST0099,11633.32,credit,2024-05-25 19:56:00,Ramirez and Sons,pending
+TXN000762,CUST0053,12897.67,credit,2024-12-29 23:50:00,Baker LLC,success
+TXN000763,CUST0074,26131.81,credit,2024-07-11 20:13:00,Owens Ltd,pending
+TXN000764,CUST0041,20448.17,credit,2024-03-20 13:41:00,Decker PLC,pending
+TXN000765,CUST0033,13072.53,debit,2024-10-16 11:39:00,"Waller, Newman and Harrison",failed
+TXN000766,CUST0088,19878.73,credit,2024-07-30 17:50:00,Young Group,pending
+TXN000767,CUST0062,8944.19,debit,2024-05-09 09:36:00,Davis Group,failed
+TXN000768,CUST0100,35277.68,credit,2024-12-03 03:47:00,"Edwards, Murillo and Adams",success
+TXN000769,CUST0058,39157.63,credit,2024-02-21 06:32:00,Wilson-Vasquez,failed
+TXN000770,CUST0044,40044.68,credit,2024-03-23 12:40:00,Perry-Martin,success
+TXN000771,CUST0012,41164.54,debit,2024-11-03 13:05:00,"Thomas, Yang and Tyler",success
+TXN000772,CUST0034,11096.29,credit,2024-11-07 01:46:00,Carr-Mcfarland,failed
+TXN000773,CUST0052,30702.14,debit,2024-12-30 19:03:00,Ross-Keith,success
+TXN000774,CUST0082,24723.48,credit,2024-04-13 21:59:00,Parsons Inc,pending
+TXN000775,CUST0037,9745.38,credit,2024-11-10 05:43:00,"Mcdonald, Kim and Meyers",success
+TXN000776,CUST0047,11970.44,credit,2024-03-21 02:17:00,"Nelson, Nelson and Lambert",failed
+TXN000777,CUST0046,33486.41,debit,2024-10-27 06:33:00,Kennedy-Nguyen,success
+TXN000778,CUST0095,35184.06,credit,2024-10-08 09:46:00,Thomas-Brown,pending
+TXN000779,CUST0075,17411.28,debit,2024-04-25 19:12:00,Mccormick Ltd,failed
+TXN000780,CUST0052,28749.59,debit,2024-03-30 13:32:00,Johnson-Elliott,success
+TXN000781,CUST0072,3628.57,debit,2024-06-23 03:51:00,Pittman Ltd,pending
+TXN000782,CUST0033,43806.89,debit,2024-12-21 14:24:00,Price Ltd,pending
+TXN000783,CUST0062,38500.66,debit,2024-08-22 21:29:00,Allen LLC,pending
+TXN000784,CUST0004,24103.69,debit,2024-02-04 12:40:00,Harmon-Smith,success
+TXN000785,CUST0087,35061.79,debit,2024-07-30 11:33:00,"Rose, Mcbride and Rivera",pending
+TXN000786,CUST0002,35043.92,debit,2024-05-07 09:05:00,"Gallegos, Beasley and Mcdonald",failed
+TXN000787,CUST0087,37441.92,debit,2024-02-08 17:59:00,Smith-Frederick,success
+TXN000788,CUST0061,15700.5,credit,2024-10-20 08:11:00,"Nunez, Strickland and Roach",pending
+TXN000789,CUST0088,46513.46,credit,2024-09-12 23:12:00,Taylor-Morris,success
+TXN000790,CUST0095,12110.41,debit,2024-04-15 07:12:00,Herrera LLC,success
+TXN000791,CUST0080,17807.81,credit,2024-03-02 02:43:00,Cummings-Knapp,pending
+TXN000792,CUST0064,30695.21,credit,2024-09-03 11:39:00,Williams PLC,failed
+TXN000793,CUST0064,44907.08,debit,2024-09-08 05:48:00,Barrera LLC,pending
+TXN000794,CUST0036,19900.0,credit,2024-01-28 16:51:00,Ryan Group,failed
+TXN000795,CUST0062,46983.32,credit,2024-09-14 11:25:00,Campbell and Sons,pending
+TXN000796,CUST0100,8748.27,credit,2024-12-23 16:29:00,Phillips-Jones,failed
+TXN000797,CUST0089,430.85,credit,2024-07-13 18:06:00,Johnson-Perkins,failed
+TXN000798,CUST0047,30642.78,debit,2024-04-05 17:16:00,"Spencer, Fuller and Reilly",success
+TXN000799,CUST0035,23572.55,debit,2024-07-06 05:31:00,"Yang, Olson and Williams",failed
+TXN000800,CUST0027,20960.46,debit,2024-07-05 12:17:00,Smith-Harris,failed
+TXN000801,CUST0024,28574.77,credit,2024-02-21 23:17:00,"Lewis, Lewis and Flynn",success
+TXN000802,CUST0072,21616.62,debit,2024-04-10 04:51:00,"Adams, Ibarra and Fry",pending
+TXN000803,CUST0020,23654.62,credit,2024-03-31 13:31:00,Spencer and Sons,success
+TXN000804,CUST0081,25855.18,debit,2024-09-06 09:16:00,"Cruz, Austin and Salazar",pending
+TXN000805,CUST0073,2394.99,credit,2024-12-19 05:03:00,"Lewis, Cummings and Stark",success
+TXN000806,CUST0033,23832.21,credit,2024-08-18 23:21:00,"Mahoney, Walsh and Hall",failed
+TXN000807,CUST0047,18021.73,debit,2024-06-25 00:26:00,"Benitez, Flores and Clark",success
+TXN000808,CUST0045,43369.76,credit,2024-10-22 18:41:00,Bowen Group,pending
+TXN000809,CUST0069,8735.2,debit,2024-06-30 10:43:00,"Ray, Hill and Jones",pending
+TXN000810,CUST0063,38739.47,debit,2024-02-10 12:39:00,"Evans, Moody and Chapman",failed
+TXN000811,CUST0060,31589.29,credit,2024-03-26 20:51:00,Ramirez-Long,failed
+TXN000812,CUST0054,31567.36,debit,2024-02-06 02:10:00,Brandt-Rojas,failed
+TXN000813,CUST0030,15680.97,debit,2024-12-29 08:38:00,"Schultz, Key and Wright",pending
+TXN000814,CUST0051,13569.69,debit,2024-07-04 23:37:00,"Estes, Lewis and Ellison",pending
+TXN000815,CUST0058,20705.31,credit,2024-01-12 04:46:00,"Watson, Williams and Cantu",success
+TXN000816,CUST0085,12589.83,credit,2024-04-17 05:25:00,Stewart Group,success
+TXN000817,CUST0013,3198.98,debit,2024-10-07 01:01:00,"Garrison, Black and Hawkins",failed
+TXN000818,CUST0068,38252.17,credit,2024-02-23 08:39:00,Jackson-Johnson,success
+TXN000819,CUST0011,32745.09,debit,2024-06-07 07:15:00,"Smith, Richards and Stafford",pending
+TXN000820,CUST0037,22163.59,credit,2024-03-08 16:53:00,Carter Ltd,success
+TXN000821,CUST0004,1767.4,debit,2024-06-15 15:29:00,Phillips LLC,pending
+TXN000822,CUST0035,27431.78,credit,2024-12-23 17:11:00,Craig-Johnson,pending
+TXN000823,CUST0077,22832.61,debit,2024-09-25 20:40:00,Simmons-Martinez,pending
+TXN000824,CUST0040,45447.07,debit,2024-10-03 07:51:00,Hoffman LLC,success
+TXN000825,CUST0057,15400.33,debit,2024-05-13 04:19:00,Flores-Ramirez,success
+TXN000826,CUST0001,26170.58,credit,2024-06-25 09:30:00,Henry LLC,pending
+TXN000827,CUST0002,34391.62,debit,2024-09-01 09:00:00,Murphy-Jackson,failed
+TXN000828,CUST0038,29854.22,credit,2024-10-07 11:12:00,"Franco, Mueller and Ball",failed
+TXN000829,CUST0072,21860.95,credit,2024-03-24 22:47:00,Bartlett-Smith,pending
+TXN000830,CUST0050,41423.06,credit,2024-05-14 02:27:00,Moore-Morris,pending
+TXN000831,CUST0031,25835.34,debit,2024-05-25 20:47:00,"Lee, Rogers and Hutchinson",pending
+TXN000832,CUST0035,20651.06,credit,2024-04-03 04:18:00,"Smith, Walker and Morgan",success
+TXN000833,CUST0082,22772.6,debit,2024-05-19 22:39:00,Wagner-Barnes,failed
+TXN000834,CUST0025,16038.98,credit,2024-01-26 17:01:00,Miller-Lopez,success
+TXN000835,CUST0014,14112.91,credit,2024-08-12 23:00:00,Brady LLC,success
+TXN000836,CUST0012,7542.68,debit,2024-04-21 10:26:00,Castro Group,failed
+TXN000837,CUST0064,49898.19,debit,2024-12-22 01:21:00,"Owen, Parker and Day",success
+TXN000838,CUST0097,47582.69,credit,2024-05-16 12:04:00,Bryan-Allen,pending
+TXN000839,CUST0061,9088.37,debit,2024-07-14 00:07:00,"Sandoval, Carter and Hogan",pending
+TXN000840,CUST0032,19246.05,debit,2024-05-06 23:02:00,Forbes-Camacho,success
+TXN000841,CUST0059,36768.79,credit,2024-09-23 21:13:00,Stevens Ltd,failed
+TXN000842,CUST0050,34075.3,debit,2024-06-14 05:40:00,Sanders LLC,pending
+TXN000843,CUST0006,37238.78,credit,2024-05-09 15:40:00,Mathews-Villanueva,failed
+TXN000844,CUST0026,18027.73,credit,2024-12-07 06:07:00,Walker Ltd,success
+TXN000845,CUST0082,21713.74,credit,2024-03-26 08:37:00,Rivera and Sons,success
+TXN000846,CUST0051,39459.3,credit,2024-01-22 18:50:00,Hernandez-Jones,pending
+TXN000847,CUST0061,34423.44,credit,2024-07-09 02:15:00,Munoz-Ortiz,success
+TXN000848,CUST0064,4579.16,debit,2024-11-16 01:03:00,Andrews Inc,failed
+TXN000849,CUST0083,7704.38,credit,2024-03-05 15:14:00,Davis Ltd,failed
+TXN000850,CUST0072,39430.21,debit,2024-08-12 23:12:00,Black PLC,success
+TXN000851,CUST0089,18894.67,credit,2024-05-08 01:31:00,Tate LLC,pending
+TXN000852,CUST0057,27955.65,debit,2024-04-07 18:11:00,"Rogers, Scott and Henry",pending
+TXN000853,CUST0045,16190.81,debit,2024-05-20 19:58:00,Peterson Group,pending
+TXN000854,CUST0021,3453.14,credit,2024-08-18 09:52:00,Baker Inc,failed
+TXN000855,CUST0070,18361.96,credit,2024-11-22 16:24:00,"Greene, Johnson and Dunn",pending
+TXN000856,CUST0024,44147.79,debit,2024-11-13 07:20:00,Hart and Sons,pending
+TXN000857,CUST0009,32917.89,debit,2024-04-07 16:43:00,"Rodriguez, Smith and Carter",failed
+TXN000858,CUST0099,27577.88,debit,2024-06-14 13:41:00,Wilson-Macias,failed
+TXN000859,CUST0015,4821.85,credit,2024-01-23 04:11:00,Norris-Marquez,success
+TXN000860,CUST0026,5361.69,credit,2024-02-20 01:36:00,Sosa Inc,pending
+TXN000861,CUST0050,32899.48,debit,2024-01-26 11:14:00,Thompson-Rich,pending
+TXN000862,CUST0092,3552.99,credit,2024-12-01 15:59:00,Johnson Group,success
+TXN000863,CUST0060,40052.99,credit,2024-07-03 17:47:00,Vincent-Parker,failed
+TXN000864,CUST0048,39714.54,credit,2024-11-11 08:33:00,Simpson LLC,success
+TXN000865,CUST0094,3528.7,debit,2024-02-09 06:33:00,Davenport-Bauer,success
+TXN000866,CUST0013,36261.34,debit,2024-04-07 06:33:00,Allen Inc,pending
+TXN000867,CUST0032,28505.68,credit,2024-10-12 23:35:00,Chang LLC,failed
+TXN000868,CUST0096,5284.65,debit,2024-12-11 14:44:00,Harris-Watts,pending
+TXN000869,CUST0055,44142.37,credit,2024-04-02 17:25:00,"Parks, Hodge and Ross",pending
+TXN000870,CUST0044,32880.02,debit,2024-06-29 10:35:00,James LLC,failed
+TXN000871,CUST0048,20623.04,debit,2024-06-14 19:15:00,Cruz-Norton,pending
+TXN000872,CUST0070,10704.27,debit,2024-07-03 14:28:00,Clark-Wilson,failed
+TXN000873,CUST0001,36318.4,debit,2024-11-01 00:33:00,Williams Group,success
+TXN000874,CUST0039,338.38,credit,2024-04-19 10:01:00,Gonzalez-Taylor,pending
+TXN000875,CUST0036,45956.41,credit,2024-02-18 01:29:00,"Henderson, Reynolds and Fisher",failed
+TXN000876,CUST0020,6929.03,debit,2024-10-25 07:14:00,"Bonilla, Aguilar and Roberts",failed
+TXN000877,CUST0039,4604.34,debit,2024-10-18 06:46:00,Cook-Murphy,success
+TXN000878,CUST0093,16241.36,debit,2024-03-29 15:52:00,"Wheeler, Anderson and Sellers",pending
+TXN000879,CUST0090,28815.86,credit,2024-10-31 20:19:00,Swanson Inc,success
+TXN000880,CUST0094,40418.98,debit,2024-02-10 01:58:00,"Terry, Cameron and Reed",failed
+TXN000881,CUST0045,43990.83,debit,2024-08-01 03:55:00,Marshall LLC,success
+TXN000882,CUST0096,32642.43,credit,2024-11-20 20:24:00,Rose-Vasquez,success
+TXN000883,CUST0040,26223.92,debit,2024-10-03 18:09:00,Fletcher PLC,failed
+TXN000884,CUST0065,34891.45,credit,2024-01-26 21:46:00,Scott Group,failed
+TXN000885,CUST0058,37644.48,credit,2024-04-23 13:18:00,Moreno PLC,failed
+TXN000886,CUST0019,6618.13,credit,2024-08-31 18:47:00,Rogers-Fox,success
+TXN000887,CUST0071,19965.57,credit,2024-07-23 16:27:00,Robinson-Robinson,pending
+TXN000888,CUST0017,38104.03,debit,2024-10-13 06:31:00,Wiley-Huffman,failed
+TXN000889,CUST0084,28570.82,credit,2024-05-04 02:17:00,Campbell Ltd,failed
+TXN000890,CUST0042,34240.05,credit,2024-02-27 21:26:00,Sampson-Weaver,failed
+TXN000891,CUST0047,17421.91,debit,2024-06-25 19:41:00,Jennings-Hughes,success
+TXN000892,CUST0099,15247.89,debit,2024-11-11 14:39:00,"Garcia, Smith and Goodwin",success
+TXN000893,CUST0057,2253.43,credit,2024-04-12 21:23:00,Bowman LLC,success
+TXN000894,CUST0097,36427.05,credit,2024-02-27 23:03:00,Newton Ltd,success
+TXN000895,CUST0080,46337.22,debit,2024-01-08 10:44:00,"Taylor, Henderson and York",success
+TXN000896,CUST0040,22508.58,credit,2024-06-18 06:47:00,Perez Inc,pending
+TXN000897,CUST0028,10198.03,debit,2024-10-07 15:39:00,Robinson-Sanchez,pending
+TXN000898,CUST0019,34756.61,credit,2024-07-11 18:57:00,Robles Inc,pending
+TXN000899,CUST0068,2183.67,credit,2024-01-31 09:12:00,Wilson-Silva,pending
+TXN000900,CUST0080,13571.36,debit,2024-12-01 00:04:00,Brown-Neal,failed
+TXN000901,CUST0085,13572.81,debit,2024-02-25 00:18:00,"Todd, Garcia and Reyes",pending
+TXN000902,CUST0050,11566.12,debit,2024-09-17 22:06:00,Bowman-Moody,failed
+TXN000903,CUST0063,43339.97,credit,2024-04-05 06:32:00,"Martinez, Ross and Wyatt",failed
+TXN000904,CUST0072,46318.24,credit,2024-01-21 07:59:00,"Gibson, Richards and Michael",pending
+TXN000905,CUST0040,16685.15,debit,2024-03-21 00:22:00,Smith and Sons,pending
+TXN000906,CUST0046,17775.35,debit,2024-04-30 16:17:00,Padilla-Payne,success
+TXN000907,CUST0081,12891.39,debit,2024-01-16 17:17:00,Ayala Ltd,success
+TXN000908,CUST0020,17095.89,debit,2024-12-02 04:05:00,Everett Ltd,pending
+TXN000909,CUST0049,26040.69,credit,2024-08-01 07:36:00,"Anderson, Weaver and Smith",success
+TXN000910,CUST0055,48527.15,debit,2024-08-17 17:08:00,"Jones, Dorsey and Davis",success
+TXN000911,CUST0084,6937.44,credit,2024-03-11 09:44:00,Johnson-Thomas,pending
+TXN000912,CUST0068,45479.04,debit,2024-03-15 20:59:00,Davidson-Castillo,pending
+TXN000913,CUST0021,15881.64,credit,2024-04-04 10:53:00,Mcdaniel-Allen,success
+TXN000914,CUST0094,1483.87,debit,2024-07-30 13:19:00,Alvarez-Hall,failed
+TXN000915,CUST0096,46689.09,debit,2024-03-18 06:06:00,Hart PLC,success
+TXN000916,CUST0024,1319.65,debit,2024-11-06 18:39:00,Erickson-Collins,success
+TXN000917,CUST0077,11616.8,credit,2024-07-02 02:44:00,Irwin LLC,failed
+TXN000918,CUST0018,25121.21,debit,2024-12-30 20:23:00,Knox LLC,success
+TXN000919,CUST0050,24577.37,credit,2024-03-24 06:14:00,Hunt-Joseph,success
+TXN000920,CUST0053,38229.3,credit,2024-05-18 13:14:00,Smith PLC,pending
+TXN000921,CUST0086,49412.29,credit,2024-02-03 05:59:00,"Barker, Harrison and Pierce",failed
+TXN000922,CUST0079,24502.25,debit,2024-08-22 07:27:00,Salinas and Sons,failed
+TXN000923,CUST0100,2100.9,debit,2024-06-09 12:39:00,"May, Zavala and Jackson",pending
+TXN000924,CUST0074,29694.35,credit,2024-09-23 03:28:00,Murray-Fischer,failed
+TXN000925,CUST0006,43890.22,credit,2024-09-22 17:25:00,Forbes-Sparks,pending
+TXN000926,CUST0006,27889.47,credit,2024-04-07 09:28:00,Miller-Chapman,failed
+TXN000927,CUST0039,38686.11,debit,2024-08-24 05:27:00,Glover-Gonzales,failed
+TXN000928,CUST0079,45952.45,credit,2024-08-25 20:28:00,Butler-Anderson,success
+TXN000929,CUST0093,25037.88,credit,2024-10-26 22:34:00,"Hernandez, Holt and Bennett",success
+TXN000930,CUST0051,20683.83,debit,2024-01-13 05:29:00,Williams and Sons,pending
+TXN000931,CUST0092,44790.79,debit,2024-02-16 08:20:00,"Porter, Jones and Gross",pending
+TXN000932,CUST0084,45359.05,credit,2024-03-04 02:07:00,"Hughes, Williams and Wade",pending
+TXN000933,CUST0058,31707.28,credit,2024-09-25 22:24:00,Long-Smith,pending
+TXN000934,CUST0066,30607.51,credit,2024-07-12 17:24:00,Martinez-Sexton,success
+TXN000935,CUST0099,8552.54,debit,2024-10-16 21:55:00,Johnson LLC,success
+TXN000936,CUST0021,43442.24,credit,2024-12-30 01:26:00,Lewis-Young,failed
+TXN000937,CUST0040,36510.79,debit,2024-05-27 20:11:00,Watson Group,success
+TXN000938,CUST0017,48022.09,credit,2024-11-14 08:00:00,Thompson-Kelly,failed
+TXN000939,CUST0064,42772.0,credit,2024-11-07 15:15:00,James Ltd,success
+TXN000940,CUST0076,32976.94,debit,2024-07-28 14:05:00,Cruz-Thompson,pending
+TXN000941,CUST0077,338.59,debit,2024-11-13 20:35:00,Martinez Ltd,success
+TXN000942,CUST0007,9250.15,credit,2024-11-30 11:02:00,"Hamilton, Wilson and Goodwin",success
+TXN000943,CUST0005,33353.16,debit,2024-06-18 02:03:00,"Merritt, Stevens and Bullock",success
+TXN000944,CUST0054,49686.82,credit,2024-12-10 09:39:00,Smith-Kennedy,pending
+TXN000945,CUST0089,34995.34,credit,2024-08-21 23:37:00,Wagner Ltd,failed
+TXN000946,CUST0005,4665.38,debit,2024-06-14 11:57:00,Bryant-Gregory,failed
+TXN000947,CUST0009,37924.51,credit,2024-05-29 15:08:00,Harvey-Greene,success
+TXN000948,CUST0089,42971.8,debit,2024-09-26 13:33:00,"Young, Young and Francis",success
+TXN000949,CUST0090,10460.46,credit,2024-02-25 18:46:00,"Greer, Ramirez and Jackson",pending
+TXN000950,CUST0068,49359.59,debit,2024-12-18 19:59:00,"Bautista, Booth and Taylor",pending
+TXN000951,CUST0037,21358.41,debit,2024-05-12 16:36:00,Wright and Sons,pending
+TXN000952,CUST0046,46356.0,debit,2024-09-23 23:40:00,Harris-Lucas,failed
+TXN000953,CUST0064,40400.94,credit,2024-12-28 09:12:00,"Smith, Calderon and Alvarado",success
+TXN000954,CUST0016,1209.1,credit,2024-04-16 19:26:00,"Swanson, Garza and Williamson",failed
+TXN000955,CUST0006,16696.27,credit,2024-01-06 20:12:00,"Gonzales, Williams and Hernandez",pending
+TXN000956,CUST0037,12728.33,credit,2024-06-06 09:32:00,"Perry, Tate and Melton",pending
+TXN000957,CUST0042,38353.96,credit,2024-12-17 10:21:00,"Hale, Chan and Alexander",failed
+TXN000958,CUST0093,28450.39,credit,2024-03-30 06:21:00,"Richards, Ayala and Smith",failed
+TXN000959,CUST0087,23960.62,debit,2024-01-19 20:08:00,Schultz Ltd,failed
+TXN000960,CUST0020,31363.75,debit,2024-08-24 13:59:00,"Kerr, Haney and Parker",pending
+TXN000961,CUST0008,41756.94,debit,2024-10-16 23:43:00,"Richards, Griffith and Smith",failed
+TXN000962,CUST0072,26798.91,credit,2024-10-22 21:21:00,Mccarty-Romero,failed
+TXN000963,CUST0009,48480.97,debit,2024-01-16 10:24:00,Blackwell and Sons,pending
+TXN000964,CUST0069,42121.86,debit,2024-04-05 19:07:00,Edwards-Warren,failed
+TXN000965,CUST0091,42892.4,credit,2024-05-19 13:05:00,"Mueller, Olson and Kline",failed
+TXN000966,CUST0031,18585.46,debit,2024-04-20 16:19:00,Rodgers-Ray,success
+TXN000967,CUST0015,18717.04,credit,2024-04-13 02:28:00,Griffith Inc,pending
+TXN000968,CUST0004,39953.27,credit,2024-04-07 10:59:00,Walls-Scott,failed
+TXN000969,CUST0094,43695.22,debit,2024-06-16 04:49:00,"Hanson, Hicks and Meadows",success
+TXN000970,CUST0067,33839.1,credit,2024-04-15 23:02:00,"Mann, Lambert and Palmer",failed
+TXN000971,CUST0050,35686.73,credit,2024-01-03 09:59:00,Wood Inc,success
+TXN000972,CUST0088,42407.72,credit,2024-06-19 14:56:00,"Keith, Moyer and James",success
+TXN000973,CUST0014,26033.68,debit,2024-01-12 18:48:00,Benson-Alvarez,failed
+TXN000974,CUST0082,44607.86,debit,2024-04-12 06:18:00,"Gray, Martin and Smith",failed
+TXN000975,CUST0069,15964.3,debit,2024-12-09 03:17:00,"Baldwin, Huber and Atkins",success
+TXN000976,CUST0021,13689.11,credit,2024-11-14 17:32:00,Johns Ltd,success
+TXN000977,CUST0027,27131.01,debit,2024-05-18 04:45:00,Walker LLC,failed
+TXN000978,CUST0074,12248.81,credit,2024-06-08 19:57:00,"Wood, Davis and Phillips",failed
+TXN000979,CUST0070,22187.95,credit,2024-01-15 15:57:00,Torres-Crawford,pending
+TXN000980,CUST0007,5305.29,credit,2024-02-14 13:25:00,Mathews-Harris,success
+TXN000981,CUST0091,29810.11,debit,2024-11-11 11:19:00,"Burns, Rodgers and Arnold",failed
+TXN000982,CUST0026,35647.81,credit,2024-08-26 18:08:00,Johnson-Trujillo,success
+TXN000983,CUST0090,23419.11,debit,2024-06-07 21:41:00,Wilson-Rasmussen,pending
+TXN000984,CUST0099,23275.17,credit,2024-04-24 04:55:00,Mcintosh-Mitchell,pending
+TXN000985,CUST0034,45643.95,debit,2024-04-03 22:58:00,Chapman PLC,pending
+TXN000986,CUST0043,39441.05,debit,2024-08-20 15:01:00,"King, Hayes and Bean",success
+TXN000987,CUST0061,5653.22,debit,2024-08-24 05:18:00,Rangel and Sons,failed
+TXN000988,CUST0078,28738.17,credit,2024-07-26 22:50:00,Fisher-Ryan,success
+TXN000989,CUST0042,27811.93,credit,2024-06-03 17:29:00,Harris and Sons,failed
+TXN000990,CUST0076,20677.96,credit,2024-10-07 05:30:00,Lewis-Morris,failed
+TXN000991,CUST0009,17042.3,debit,2024-08-10 18:50:00,"Thomas, Hatfield and Anderson",failed
+TXN000992,CUST0070,34709.72,credit,2024-12-05 21:04:00,Rodriguez-Lindsey,pending
+TXN000993,CUST0092,28713.67,debit,2024-02-28 18:38:00,"Bradford, Obrien and Wood",failed
+TXN000994,CUST0042,27758.83,debit,2024-03-31 09:25:00,"Clark, Warren and Wilson",success
+TXN000995,CUST0077,5446.14,debit,2024-06-16 15:41:00,Weaver Group,pending
+TXN000996,CUST0008,4535.74,credit,2024-10-24 20:51:00,"Johnson, Hunt and Esparza",success
+TXN000997,CUST0097,7344.8,credit,2024-08-19 17:18:00,Guzman PLC,failed
+TXN000998,CUST0079,28900.79,credit,2024-04-15 21:56:00,Vazquez Ltd,failed
+TXN000999,CUST0039,28518.12,debit,2024-08-10 22:58:00,Wu-Gallagher,failed
+TXN001000,CUST0012,29140.52,debit,2024-03-06 09:03:00,Anderson-Perry,failed

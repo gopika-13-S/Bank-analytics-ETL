@@ -1,0 +1,101 @@
+customer_id,name,email,phone,city,account_type
+CUST0001,Mary Perry,nicholasreid@example.org,+1-755-699-3701x1818,Olsontown,salary
+CUST0002,Melissa Sanchez,hsalas@example.net,356.664.4165,East Travisville,savings
+CUST0003,Crystal Miller,bpalmer@example.org,267.594.3516,North Ryanstad,savings
+CUST0004,Alexandra Freeman,johnvalencia@example.net,519-240-0260,West Sharon,salary
+CUST0005,Samantha Bush,aprilfleming@example.org,(660)305-3464,New Jeffrey,current
+CUST0006,Robert Nelson,hawkinsapril@example.net,415.307.6158,Palmermouth,savings
+CUST0007,Dawn Cunningham,sweeneynancy@example.com,960-749-9065,New Michaelhaven,savings
+CUST0008,Derek Mccoy,melissachapman@example.com,+1-369-247-3650x5862,Catherineside,savings
+CUST0009,Melissa Serrano,merrittjoshua@example.com,751-832-7610x1026,Lake Gary,salary
+CUST0010,Hannah Watkins,dakotahays@example.com,001-455-951-3059x47970,South Catherineland,savings
+CUST0011,Aaron Hall,timothyatkins@example.net,208-557-8886,West Joshuafurt,salary
+CUST0012,Miss Rachel Wilcox,ronaldjohnson@example.net,+1-925-926-5386,Melissaborough,salary
+CUST0013,Mary Dalton,andreastone@example.com,(864)848-1716x06785,Grahamshire,salary
+CUST0014,Andrew Mercado,glennadams@example.org,+1-421-881-3574x466,Larryton,savings
+CUST0015,Austin Sharp,william24@example.org,2994879894,Stevenstad,salary
+CUST0016,April Cross,allenrobert@example.com,+1-324-472-3021x9574,Jenniferchester,current
+CUST0017,Stephen Joyce,susan62@example.net,350-297-9996,Port Erinborough,savings
+CUST0018,Roger Huff,pwashington@example.org,690-693-5886x10124,Knoxborough,savings
+CUST0019,Patrick Adkins,luke61@example.com,5964609079,East Terribury,savings
+CUST0020,Erika Cline,srobertson@example.org,+1-211-385-5624x7652,Mannstad,savings
+CUST0021,Sheila Landry,trevor30@example.net,666-213-2521,West James,savings
+CUST0022,Craig French,stephaniealexander@example.net,209-237-4233,Clayview,salary
+CUST0023,Julie Mckenzie,davidbullock@example.net,6515973024,East Jimmymouth,salary
+CUST0024,Erica Rojas,thomassmith@example.net,225.673.8737x785,Veronicafurt,savings
+CUST0025,Sharon Wilson,ugross@example.org,317-883-8709x47464,New Anthonyborough,salary
+CUST0026,Troy Olsen,brownivan@example.net,701.576.8321x7445,Joshuashire,savings
+CUST0027,Michael Mason,cthomas@example.net,001-792-733-2260x55720,New Tylerfurt,salary
+CUST0028,Kevin Wolf,rknox@example.org,2052994178,East Thomaschester,salary
+CUST0029,Jacqueline Shepherd,spencerclayton@example.org,726.475.3207,Lake Christianborough,salary
+CUST0030,Denise Davenport,david46@example.com,001-399-666-3876x177,New Judithmouth,salary
+CUST0031,Gabriela Gonzalez,tammyandrews@example.org,658.344.0836,North Rebeccahaven,current
+CUST0032,Teresa Cooper,jennifer31@example.net,(651)808-1284x30751,West Billyland,savings
+CUST0033,Joseph Cook,jessicamelton@example.net,3248301314,Whitechester,current
+CUST0034,Scott Brown,caitlinhall@example.org,(827)482-2043x2121,Nelsonfurt,salary
+CUST0035,Sharon Lawrence,kbrown@example.com,(232)781-7982x2739,Bakerstad,current
+CUST0036,Tiffany Hill,masseycourtney@example.net,501.451.8427x4790,Ramirezfort,savings
+CUST0037,Mary Torres,simmonsjoshua@example.com,+1-373-425-2156,Williamfort,savings
+CUST0038,Michael Nguyen,stephenschristine@example.com,5295163352,Nicoleton,salary
+CUST0039,Jeffrey Lucas,wesleyhill@example.net,(514)567-3719x790,Davidview,current
+CUST0040,Caroline Anderson,kerri85@example.org,+1-974-576-4878,Crystaltown,current
+CUST0041,Anthony Watson,butlergloria@example.net,846.618.3114x505,South Meagan,current
+CUST0042,Joshua Carroll,jclark@example.com,556.851.1829,New Sandra,savings
+CUST0043,Karen Suarez,ashleegriffin@example.com,(210)297-2821,Port Katherinemouth,savings
+CUST0044,Jason Hurley,gtapia@example.com,001-400-853-7015x45577,Port Kylehaven,current
+CUST0045,Eric Goodman,jennifermckenzie@example.org,7657567149,New Catherine,savings
+CUST0046,Roy Harris,dawn38@example.net,(712)859-8970x12993,Mariafurt,savings
+CUST0047,Sharon Gonzalez,sheena84@example.net,(438)755-5691,North Lorraineside,current
+CUST0048,Gina Drake,shanerodgers@example.org,827.304.8925x61121,South Kimberlymouth,savings
+CUST0049,Steven Howell,stephanie43@example.net,929-247-1093x06478,Lake Davidhaven,current
+CUST0050,Angela Thompson,pmoore@example.com,294.437.5474x10066,Douglasview,current
+CUST0051,Logan Bowman,randolphderrick@example.com,626.602.7782x8294,East Robert,salary
+CUST0052,Tara Davis,davidjohnson@example.org,(656)838-4148x58367,Suttonland,current
+CUST0053,Morgan Hunter,ewebb@example.net,+1-679-851-3540x18611,Bradleyberg,savings
+CUST0054,Misty James,melissa55@example.net,(225)516-0712x944,Moraleschester,salary
+CUST0055,Patrick Hodges,kingrobin@example.com,+1-442-388-0894x154,Jeffreyport,current
+CUST0056,Patrick Solis,ballardsharon@example.net,471-469-7234,West Jerome,salary
+CUST0057,Jeffrey Shaffer,uwhite@example.com,613-430-2518x3672,East Donnabury,savings
+CUST0058,Philip Reynolds,lauren23@example.net,410-238-7914x100,South Kevinfort,current
+CUST0059,Krista Marshall MD,katrina12@example.org,(572)612-4991x166,Lake Logan,savings
+CUST0060,Jennifer Dorsey,jenningsmichelle@example.net,001-840-680-1544x06219,Hughesmouth,salary
+CUST0061,Brittney Gutierrez,richardkoch@example.org,7155345390,New Courtneyfort,current
+CUST0062,Joseph Hill,shawnanderson@example.com,450.794.6033x3141,Alexanderton,salary
+CUST0063,Jack Cooley,juliebarnes@example.net,(362)667-6411,South Christina,salary
+CUST0064,Christina Watkins,praymond@example.com,(759)891-7639x03230,South Christineland,current
+CUST0065,Adam Wyatt,grayandrew@example.com,001-519-245-2514x19742,East Janicestad,salary
+CUST0066,Diana Williams,robert47@example.org,613-202-7349x104,Reesefurt,savings
+CUST0067,Dean Walker,johughes@example.org,(528)636-7842,Nathanielland,salary
+CUST0068,Christopher Roberts,connie21@example.org,495-397-9337,Lake Davidburgh,savings
+CUST0069,Michael Wilkinson,willisjonathan@example.com,001-275-244-4959,Moodymouth,savings
+CUST0070,Lori Knight,summersanna@example.net,2516844536,Port David,salary
+CUST0071,Michael Jones,monicalamb@example.org,810.792.7194x213,Lake Sandraburgh,savings
+CUST0072,Eric Diaz,tparrish@example.net,418-728-8722x804,New Samanthaport,current
+CUST0073,Amy Logan,morgancarroll@example.net,(393)700-7945,New Nicholaston,savings
+CUST0074,Michael Browning,jwright@example.net,895.662.4696,Reginaburgh,savings
+CUST0075,Erika Mccarty,shawnmccarthy@example.org,(517)912-5797,Shermanville,savings
+CUST0076,William Clark,ashley56@example.com,591-281-7208,Zacharyland,current
+CUST0077,Eric Haas,tylerward@example.com,001-298-544-5290,East Kara,current
+CUST0078,Patricia Castaneda,charles79@example.com,001-514-327-2122x9178,Garzashire,current
+CUST0079,Laura Rivera,laurieshepherd@example.net,001-991-388-5033,Saraville,salary
+CUST0080,Linda Washington,laurameyers@example.net,771.670.4744x4356,Port Gregory,current
+CUST0081,Richard Rodgers,joe81@example.net,692-771-7906,New Chad,savings
+CUST0082,Paul Molina,howardmatthew@example.net,001-907-688-3016,North Drew,current
+CUST0083,Alexis Moore,amanda99@example.org,464.476.1873x04695,Allenside,current
+CUST0084,Travis Berry,nicolepotter@example.com,001-617-287-6394x233,New Dawnmouth,savings
+CUST0085,Richard Ford,quinnrodney@example.com,(383)377-5816x16051,North Annside,salary
+CUST0086,Omar Mclaughlin,brandonandersen@example.com,001-639-863-5378x440,Reedland,current
+CUST0087,Melinda Haney,andrewwilson@example.net,(821)738-4184x78296,Faulknermouth,salary
+CUST0088,Katherine Johnson,ojimenez@example.com,834-504-6430x578,Lyonsside,salary
+CUST0089,Mitchell Adams,john56@example.org,304-771-5275x11764,East Davidshire,salary
+CUST0090,Crystal Davis,cody89@example.com,+1-681-564-7462x765,West Dale,savings
+CUST0091,Justin Green Jr.,vterry@example.com,(402)279-3109,New Danielle,salary
+CUST0092,Jermaine Long,fernandezkristin@example.net,7932842681,North Daniel,salary
+CUST0093,Jessica Perry,earlrobinson@example.net,(981)913-2705x3735,North Samantha,savings
+CUST0094,Sheryl Fritz,scannon@example.com,546-220-4010x2769,New Andrewberg,salary
+CUST0095,Tanya White,ayalapreston@example.net,929-590-6386x86836,Soniaborough,salary
+CUST0096,Maria Brooks,michellefigueroa@example.net,001-663-737-9296x71621,Lake Christopher,savings
+CUST0097,Jeffrey Smith MD,ddonaldson@example.org,(816)564-2262,Schneiderfurt,savings
+CUST0098,Drew Brown,michael59@example.org,508.568.3716,Glennville,current
+CUST0099,Peter Ellison,xwatson@example.org,751-446-8934x793,North Mackenzie,current
+CUST0100,Haley Wilson,peter76@example.com,+1-381-709-4197x04840,Rodgersborough,current
