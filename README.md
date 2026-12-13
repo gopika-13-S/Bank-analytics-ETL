@@ -1,192 +1,91 @@
-# 🛡️ Banking Fraud Detection System
+# Banking Fraud Analytics ETL
 
-## 📌 Overview
-This project is an End-to-End AI-Powered Banking Fraud Detection System developed using Python, Flask, SQLite, Machine Learning, and ETL pipelines. It analyzes banking transactions, detects potentially fraudulent activities using rule-based logic and the Isolation Forest algorithm, and presents the results through an interactive web dashboard with AI-generated fraud insights.
+> An end-to-end analytics application that combines ETL, rule-based checks, anomaly detection, and a Flask dashboard for banking fraud investigation.
 
----
+[![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Flask](https://img.shields.io/badge/Flask-Web%20App-000000?logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
+[![Machine Learning](https://img.shields.io/badge/ML-Isolation%20Forest-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
+[![Data](https://img.shields.io/badge/Data-ETL%20%7C%20SQLite-0F766E)](https://github.com/gopika-13-S/Bank-analytics-ETL)
 
-## 🚀 Features
-- 🔹 Synthetic banking data generation
-- 🔹 ETL pipeline for data cleaning and transformation
-- 🔹 SQLite data warehouse
-- 🔹 Rule-based fraud detection
-- 🔹 Machine Learning fraud detection using Isolation Forest
-- 🔹 Real-time fraud monitoring dashboard
-- 🔹 Risk categorization (High, Medium, Low)
-- 🔹 AI-powered fraud analysis using Ollama (Llama 3.2)
-- 🔹 Voice summary using pyttsx3
-- 🔹 Interactive charts and transaction details
+## Overview
 
----
+Banking Fraud Analytics ETL demonstrates how transaction data can move from generation and cleaning to storage, fraud scoring, and investigation. The application combines deterministic rules with the Isolation Forest algorithm and presents risk categories through an interactive Flask dashboard.
 
-## 🛠️ Tech Stack
+The project is built with synthetic banking data for educational and portfolio use.
 
-### Programming Language
+## Key features
+
+- Generate synthetic customer and transaction data
+- Clean, transform, and enrich data through an ETL workflow
+- Store processed data in a SQLite warehouse
+- Detect suspicious activity with rule-based logic
+- Identify anomalies with Isolation Forest
+- Categorize transactions by risk level
+- Explore results through a Flask dashboard and charts
+- Generate optional AI-assisted and voice summaries when configured
+
+## Workflow
+
+```text
+Generate sample data → ETL cleaning and enrichment → SQLite warehouse
+                                                        ↓
+                                  Rules + Isolation Forest anomaly scoring
+                                                        ↓
+                                          Flask monitoring dashboard
+```
+
+## Tech stack
+
 - Python
-
-### Framework
 - Flask
-
-### Database
+- Pandas and NumPy
+- Scikit-learn Isolation Forest
 - SQLite
+- Chart.js, HTML, CSS, and JavaScript
+- Optional Ollama and pyttsx3 integrations
 
-### Machine Learning
-- Scikit-learn (Isolation Forest)
-
-### Libraries
-- Pandas
-- Faker
-- pyttsx3
-- Ollama
-
-### Frontend
-- HTML
-- CSS
-- JavaScript
-- Chart.js
-
----
-
-## 📂 Project Structure
-
-```
-Banking-Fraud-Detection-System/
-│
-├── app.py
-├── generate_data.py
-├── etl_pipeline.py
-├── warehouse.py
-├── fraud_detection.py
-├── requirements.txt
-├── README.md
-│
-└── data/
-    ├── banking_warehouse.db
-    ├── customers.csv
-    ├── transactions.csv
-    └── enriched_transactions.csv
-```
-
----
-
-## ⚙️ Workflow
-
-```
-Generate Data
-      │
-      ▼
-ETL Pipeline
-      │
-      ▼
-SQLite Data Warehouse
-      │
-      ▼
-Fraud Detection
-      │
-      ▼
-Flask Dashboard
-      │
-      ▼
-AI Analysis & Voice Report
-```
-
----
-
-## ▶️ Installation
-
-Clone the repository
+## Run locally
 
 ```bash
-git clone https://github.com/yourusername/Banking-Fraud-Detection-System.git
-```
-
-Go to the project folder
-
-```bash
-cd Banking-Fraud-Detection-System
-```
-
-Install dependencies
-
-```bash
+git clone https://github.com/gopika-13-S/Bank-analytics-ETL.git
+cd Bank-analytics-ETL
+python -m venv .venv
+source .venv/bin/activate       # Windows: .venv\\Scripts\\activate
 pip install -r requirements.txt
 ```
 
----
-
-## ▶️ Run the Project
-
-Generate sample data
+Run the pipeline from the `digital banking` directory:
 
 ```bash
+cd "digital banking"
 python generate_data.py
-```
-
-Run the ETL pipeline
-
-```bash
 python etl_pipeline.py
-```
-
-Create the data warehouse
-
-```bash
 python warehouse.py
-```
-
-Run fraud detection
-
-```bash
 python fraud_detection.py
-```
-
-Start the Flask application
-
-```bash
 python app.py
 ```
 
-Open your browser and visit
+Open `http://127.0.0.1:5000` in your browser.
 
+## Project structure
+
+```text
+Bank-analytics-ETL/
+├── digital banking/
+│   ├── app.py
+│   ├── generate_data.py
+│   ├── etl_pipeline.py
+│   ├── warehouse.py
+│   ├── fraud_detection.py
+│   └── ai_fraud_report.py
+├── digital banking/data/
+└── requirements.txt
 ```
-http://127.0.0.1:5000
-```
 
----
+## Production considerations
 
-## 📊 Dashboard Highlights
+This project uses synthetic data and is not a production fraud platform. A production implementation would require secure data handling, model monitoring, access controls, audit logging, explainability, and validation against approved financial-risk policies.
 
-- Transaction overview
-- Fraud detection summary
-- Risk distribution chart
-- Transaction filtering
-- Detailed transaction view
-- AI-generated fraud analysis
-- Voice-enabled fraud report
+## Author
 
----
-
-## 🎯 Future Enhancements
-
-- Live transaction streaming
-- Deep Learning-based fraud detection
-- User authentication
-- Cloud database integration
-- Docker deployment
-- REST API support
-
----
-
-## 👩‍💻 Author
-
-**Gopika S**
-
-Bachelor of Engineering (Computer Science & Engineering)
-
-Interested in Python, Machine Learning, AI, Data Engineering, and Software Development.
-
----
-
-## 📄 License
-
-This project is created for educational and portfolio purposes.
+**Gopika S** · [GitHub](https://github.com/gopika-13-S)
